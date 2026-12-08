@@ -1,0 +1,47 @@
+name: Publish approved release v1.0.0
+"on":
+  push:
+    branches: [publish-release-v1-0-0]
+    paths: ['.github/workflows/publish-approved-release.yml']
+permissions:
+  contents: write
+concurrency:
+  group: publish-approved-v1.0.0
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.repository == 'Kapilesh-T/Kapilesh-T' && github.ref == 'refs/heads/publish-release-v1-0-0'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Publish exact approved commit
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: Kapilesh-T/Kapilesh-T
+          RELEASE_TAG: v1.0.0
+          TARGET_SHA: 9410cbdef8dfa4eba52585b980813aca3bc89217
+          RELEASE_TITLE: "v1.0.0 — Developer Portfolio Snapshot"
+        run: |
+          set -euo pipefail
+          # Refuse to publish if main moved; never overwrite an existing tag.
+          test "$(gh api "repos/$GH_REPO/git/ref/heads/main" --jq .object.sha)" = "$TARGET_SHA"
+          notes=$(mktemp)
+          trap 'rm -f -- "$notes"' EXIT
+          cat > "$notes" <<'RELEASE_NOTES'
+          ## Initial portfolio snapshot
+          
+          - First-year Computer Science Engineering student with an AI security research career focus.
+          - Five documented Linux learning projects, including verified hosted CI evidence.
+          - Google Developers and NVIDIA Developer Forums links.
+          - Completed learning, practical Linux experience and cybersecurity learning interests.
+          - Transparent AI-assisted development disclosure.
+          
+          This is a documentation snapshot of a student portfolio, not a software product release or a claim of independent professional research experience.
+          
+          [Linux portfolio](https://github.com/Kapilesh-T/Linux-Projects)
+          RELEASE_NOTES
+          gh api --method POST "repos/$GH_REPO/git/refs" -f "ref=refs/tags/$RELEASE_TAG" -f "sha=$TARGET_SHA" --silent
+          gh release create "$RELEASE_TAG" --verify-tag --title "$RELEASE_TITLE" --notes-file "$notes" --latest
+          test "$(gh api "repos/$GH_REPO/git/ref/tags/$RELEASE_TAG" --jq .object.sha)" = "$TARGET_SHA"
+          gh release view "$RELEASE_TAG" --json tagName,url,isDraft,isPrerelease
