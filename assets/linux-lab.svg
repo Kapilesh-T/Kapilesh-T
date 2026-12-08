@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="174" viewBox="0 0 780 174" role="img" aria-labelledby="title desc">
+<title id="title">Linux engineering lab</title><desc id="desc">Five educational projects. Bash utilities and reference notes, with documented testing and security scope.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081525"/><stop offset=".58" stop-color="#152342"/><stop offset="1" stop-color="#302353"/></linearGradient>
+<linearGradient id="aurora"><stop stop-color="#58E6DC"/><stop offset=".48" stop-color="#70A8FF"/><stop offset="1" stop-color="#C4A0FF"/></linearGradient>
+</defs><rect x="1" y="1" width="778" height="172" rx="24" fill="url(#bg)" stroke="#53658B" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<text x="28" y="38" fill="#B6F5EE" font-size="20" letter-spacing="2" font-weight="650">LINUX ENGINEERING LAB</text>
+<path d="M34 56 H746" stroke="url(#aurora)" stroke-width="2"/>
+<rect x="28" y="70" width="222" height="82" rx="12" fill="#14263D" stroke="#41587A"/><text x="44" y="109" fill="#B6F5EE" font-size="31" font-weight="750">05</text><text x="44" y="135" fill="#D5E0F2" font-size="20">Projects</text><rect x="279" y="70" width="222" height="82" rx="12" fill="#14263D" stroke="#41587A"/><text x="295" y="109" fill="#B6F5EE" font-size="31" font-weight="750">Bash</text><text x="295" y="135" fill="#D5E0F2" font-size="20">Core tooling</text><rect x="530" y="70" width="222" height="82" rx="12" fill="#14263D" stroke="#41587A"/><text x="546" y="109" fill="#B6F5EE" font-size="31" font-weight="750">CI</text><text x="546" y="135" fill="#D5E0F2" font-size="20">Test evidence</text></g></svg>
