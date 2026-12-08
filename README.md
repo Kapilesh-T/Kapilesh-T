@@ -12,12 +12,13 @@ My [Linux Projects portfolio](https://github.com/Kapilesh-T/Linux-Projects) cont
 
 | Project | Scope |
 | --- | --- |
+| [User and Group Management](https://github.com/Kapilesh-T/Linux-Projects/blob/main/%E2%9A%99%EF%B8%8F%20Applied/05-%20USER%20AND%20GROUP%20MANAGEMENT/README.md) | Lab-scoped Bash account administration with dry-run safeguards, local-record validation and isolated lifecycle tests on Debian, Ubuntu and Kali. |
 | [File Organizer](https://github.com/Kapilesh-T/Linux-Projects/blob/main/%E2%9A%99%EF%B8%8F%20Applied/04-%20FILE%20ORGANIZER/README.md) | Modular Bash utility with dry-run, logging, undo and a regression test suite. |
 | [System Reporter](https://github.com/Kapilesh-T/Linux-Projects/blob/main/%E2%9A%99%EF%B8%8F%20Applied/03-%20SYSTEM%20REPORTER/README.md) | System information reporting across hardware, storage, networking and processes. |
 | [Password Generator](https://github.com/Kapilesh-T/Linux-Projects/blob/main/%F0%9F%8C%B1%20Foundational/01-Password%20Generator/README.md) | Educational Bash utility with configurable length and strength indication. |
 | [Linux Cheatsheet](https://github.com/Kapilesh-T/Linux-Projects/blob/main/%F0%9F%8C%B1%20Foundational/02-Linux%20Cheatsheet/README.md) | Reference notes covering Linux commands, permissions, networking and security. |
 
-**Work in progress:** Linux User and Group Management — a lab-scoped Bash tool for account and group administration, with dry-run safeguards and automated tests. [Preliminary archive](https://github.com/Kapilesh-T/Linux-Projects/blob/main/%E2%9A%99%EF%B8%8F%20Applied/05-Linux-User-Group-Management-Reviewed.zip); final source integration and project-specific CI verification are pending.
+[Project 05 CI evidence](https://github.com/Kapilesh-T/Linux-Projects/actions/runs/48011684638) — ShellCheck, regression tests and disposable Linux container integration checks passed.
 
 These are educational projects, some developed with AI assistance. They are not production security tools. See the individual project documentation for implementation scope and test evidence.
 
