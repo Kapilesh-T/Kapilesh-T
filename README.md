@@ -4,7 +4,7 @@
 
 SNS College of Technology, India
 
-I am developing foundations in cybersecurity, Linux, programming and data science, with a long-term interest in secure and trustworthy AI systems.
+I am building foundations in Linux, programming, mathematics and cybersecurity, with a long-term focus on AI security research and secure, trustworthy machine learning systems.
 
 ## Selected projects
 
@@ -17,13 +17,23 @@ My [Linux Projects portfolio](https://github.com/Kapilesh-T/Linux-Projects) cont
 | [Password Generator](https://github.com/Kapilesh-T/Linux-Projects/blob/main/%F0%9F%8C%B1%20Foundational/01-Password%20Generator/README.md) | Educational Bash utility with configurable length and strength indication. |
 | [Linux Cheatsheet](https://github.com/Kapilesh-T/Linux-Projects/blob/main/%F0%9F%8C%B1%20Foundational/02-Linux%20Cheatsheet/README.md) | Reference notes covering Linux commands, permissions, networking and security. |
 
-These are learning projects; the presence of tests does not imply independent validation or production readiness.
+**Work in progress:** Linux User and Group Management — a lab-scoped Bash tool for account and group administration, with dry-run safeguards and automated tests. A preliminary ZIP is available in the portfolio; the final source-tree integration and project-specific GitHub CI verification are pending.
+
+These are educational projects, some developed with AI assistance. They are not production security tools. See the individual project documentation for implementation scope and test evidence.
+
+[Repository CI history](https://github.com/Kapilesh-T/Linux-Projects/actions)
+
+## Practical learning
+
+- Configured a Kali Linux installation on an external SSD and troubleshot boot, wireless networking and the desktop environment.
+- Practiced security log analysis using sample web access logs, focusing on suspicious request patterns, IP activity and evidence-based findings.
 
 ## Currently learning
 
-- Python programming, Bash and Linux
-- Computer networking and cybersecurity fundamentals
+- Linux administration, Bash scripting, Git and GitHub
+- Python programming, computer networking and cybersecurity fundamentals
 - Mathematics, statistics and data science
+- Introductory machine learning, JAX and AI infrastructure concepts
 
 ## Research interests
 
@@ -31,10 +41,13 @@ AI security, machine learning security, adversarial machine learning, AI red tea
 
 ## Completed learning
 
-- Google — Foundations of Cybersecurity (course completion)
+- Google — Foundations of Cybersecurity (Coursera course completion)
+- Google Developers × NVIDIA — Scale and Serve JAX Models on NVIDIA GPUs (learning badge)
+
+[Google Developer profile](https://g.dev/kapilesht)
 
 ## Opportunities and contact
 
-Interested in student research opportunities, technical internships and open-source collaboration.
+Interested in student research opportunities, AI/ML security and cybersecurity internships, and open-source collaboration. Currently developing foundational skills through coursework and practical projects.
 
 [LinkedIn](https://www.linkedin.com/in/kapilesh-t/) · [GitHub portfolio](https://github.com/Kapilesh-T/Linux-Projects)
