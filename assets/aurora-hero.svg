@@ -8,7 +8,7 @@
 <path d="M0 218 C190 90 270 330 510 185 S790 20 960 96" fill="none" stroke="url(#aurora)" stroke-width="42" opacity=".11"/>
 <path d="M0 236 C190 108 270 348 510 203 S790 38 960 114" fill="none" stroke="url(#aurora)" stroke-width="3" opacity=".6"/>
 <path d="M0 252 C190 124 270 364 510 219 S790 54 960 130" fill="none" stroke="#A7F3D0" opacity=".26"/>
-<g stroke="#96B9FF" stroke-width="2" opacity=".65">
+<g fill="none" stroke="#96B9FF" stroke-width="2" opacity=".65">
 <path d="M751 65 838 91 906 49 M751 65 785 144 838 91 906 155 785 144 751 205 906 155 M838 91 906 49 906 155 864 237 751 205"/>
 <circle cx="751" cy="65" r="7" fill="#58E6DC" stroke="#E6F6FF"/><circle cx="838" cy="91" r="12" fill="#C4A0FF" stroke="#E6F6FF"/><circle cx="906" cy="49" r="7" fill="#58E6DC" stroke="#E6F6FF"/><circle cx="785" cy="144" r="7" fill="#C4A0FF" stroke="#E6F6FF"/><circle cx="906" cy="155" r="7" fill="#58E6DC" stroke="#E6F6FF"/><circle cx="751" cy="205" r="7" fill="#C4A0FF" stroke="#E6F6FF"/><circle cx="864" cy="237" r="7" fill="#58E6DC" stroke="#E6F6FF"/>
 </g>
