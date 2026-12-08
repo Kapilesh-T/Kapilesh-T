@@ -45,7 +45,7 @@ AI security, machine learning security, adversarial machine learning, AI red tea
 - Google — Foundations of Cybersecurity (Coursera course completion)
 - Google Developers × NVIDIA — Scale and Serve JAX Models on NVIDIA GPUs (learning badge)
 
-[Google Developer profile](https://g.dev/kapilesht)
+[Google Developer profile](https://g.dev/kapilesht) · [NVIDIA Developer Forums profile](https://forums.developer.nvidia.com/u/kapilesh)
 
 ## Opportunities and contact
 
