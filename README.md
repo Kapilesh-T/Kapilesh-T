@@ -2,7 +2,7 @@
 
 **Computer Science and Engineering undergraduate | Aspiring AI Security Researcher**
 
-SNS College of Technology, India
+SNS College of Technology · Coimbatore, India · First-year undergraduate
 
 I am building foundations in Linux, programming, mathematics and cybersecurity, with a long-term focus on AI security research and secure, trustworthy machine learning systems.
 
@@ -17,11 +17,11 @@ My [Linux Projects portfolio](https://github.com/Kapilesh-T/Linux-Projects) cont
 | [Password Generator](https://github.com/Kapilesh-T/Linux-Projects/blob/main/%F0%9F%8C%B1%20Foundational/01-Password%20Generator/README.md) | Educational Bash utility with configurable length and strength indication. |
 | [Linux Cheatsheet](https://github.com/Kapilesh-T/Linux-Projects/blob/main/%F0%9F%8C%B1%20Foundational/02-Linux%20Cheatsheet/README.md) | Reference notes covering Linux commands, permissions, networking and security. |
 
-**Work in progress:** Linux User and Group Management — a lab-scoped Bash tool for account and group administration, with dry-run safeguards and automated tests. A preliminary ZIP is available in the portfolio; the final source-tree integration and project-specific GitHub CI verification are pending.
+**Work in progress:** Linux User and Group Management — a lab-scoped Bash tool for account and group administration, with dry-run safeguards and automated tests. [Preliminary archive](https://github.com/Kapilesh-T/Linux-Projects/blob/main/%E2%9A%99%EF%B8%8F%20Applied/05-Linux-User-Group-Management-Reviewed.zip); final source integration and project-specific CI verification are pending.
 
 These are educational projects, some developed with AI assistance. They are not production security tools. See the individual project documentation for implementation scope and test evidence.
 
-[Repository CI history](https://github.com/Kapilesh-T/Linux-Projects/actions)
+[Repository CI history](https://github.com/Kapilesh-T/Linux-Projects/actions) · [Security policy](https://github.com/Kapilesh-T/Linux-Projects/blob/main/SECURITY.md)
 
 ## Practical learning
 
@@ -48,6 +48,6 @@ AI security, machine learning security, adversarial machine learning, AI red tea
 
 ## Opportunities and contact
 
-Interested in student research opportunities, AI/ML security and cybersecurity internships, and open-source collaboration. Currently developing foundational skills through coursework and practical projects.
+Open to student research opportunities, AI/ML security and cybersecurity internships, and beginner-friendly open-source collaboration.
 
 [LinkedIn](https://www.linkedin.com/in/kapilesh-t/) · [GitHub portfolio](https://github.com/Kapilesh-T/Linux-Projects)
