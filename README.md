@@ -6,6 +6,8 @@
 
 SNS College of Technology · Coimbatore, India · First-year undergraduate
 
+IIT Madras BS in Data Science and Applications — Qualifier stage (not yet admitted to the Foundation level).
+
 I am building foundations in Linux, programming, mathematics and cybersecurity, with a long-term focus on AI security research and secure, trustworthy machine learning systems.
 
 ## 01 · Linux engineering lab
@@ -62,4 +64,4 @@ Open to student research opportunities, AI/ML security and cybersecurity interns
 
 ---
 
-<sub>Aurora Intelligence · Profile V2.1 · Custom repository-hosted vector artwork</sub>
+<sub>Aurora Intelligence · Profile V2.2 · Custom repository-hosted vector artwork</sub>
