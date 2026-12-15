@@ -48,6 +48,7 @@ AI security, machine learning security, adversarial machine learning, AI red tea
 
 ## 04 · Learning credentials
 
+- NVIDIA — AI for All: From Basics to GenAI Practice (certificate of completion, December 2026)
 - Google — Foundations of Cybersecurity (Coursera course completion)
 - Google Developers × NVIDIA — Scale and Serve JAX Models on NVIDIA GPUs (learning badge)
 
@@ -61,4 +62,4 @@ Open to student research opportunities, AI/ML security and cybersecurity interns
 
 ---
 
-<sub>Aurora Intelligence · Profile V2.0 · Custom repository-hosted vector artwork</sub>
+<sub>Aurora Intelligence · Profile V2.1 · Custom repository-hosted vector artwork</sub>
