@@ -30,7 +30,13 @@ These are educational projects, some developed with AI assistance. They are not 
 
 ## 02 · JAX inference engineering lab
 
-[JAX Model Inference Benchmark](https://github.com/Kapilesh-T/jax-model-inference-benchmark) — AI-assisted educational implementation comparing NumPy, eager JAX and JIT-compiled inference on synthetic inputs. Includes configurable benchmarks, correctness tests, JSON/CSV reports and a local synthetic inference HTTP demo. [CPU CI history](https://github.com/Kapilesh-T/jax-model-inference-benchmark/actions). [Verified CPU CI](https://github.com/Kapilesh-T/jax-model-inference-benchmark/actions/runs/49715958496) · [v0.1.0 release](https://github.com/Kapilesh-T/jax-model-inference-benchmark/releases/tag/v0.1.0) · [Threat model](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/docs/THREAT_MODEL.md). Independent learner validation and GPU experiments remain pending.
+[JAX Model Inference Benchmark](https://github.com/Kapilesh-T/jax-model-inference-benchmark) — AI-assisted educational implementation comparing NumPy, eager JAX and JIT-compiled inference on synthetic inputs. Includes configurable benchmarks, correctness tests, JSON/CSV reports and a local synthetic inference HTTP demo. [CPU CI history](https://github.com/Kapilesh-T/jax-model-inference-benchmark/actions). [Verified CPU CI](https://github.com/Kapilesh-T/jax-model-inference-benchmark/actions/runs/49720949013) · [v0.1.0 release](https://github.com/Kapilesh-T/jax-model-inference-benchmark/releases/tag/v0.1.0) · [Threat model](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/docs/THREAT_MODEL.md). The local HTTP demo now rejects ambiguous request framing and malformed nested JSON, with additional regression tests. Branch coverage and artifact checksum verification have been configured in CI; validation of these latest changes is pending. Independent learner validation and GPU experiments remain pending.
+
+## Engineering practices
+
+Both engineering repositories include security policies, contribution guidelines and weekly Dependabot configuration. Changes are tracked through version control and CI; configuration alone does not establish successful execution or production readiness.
+
+[Linux contribution guidelines](https://github.com/Kapilesh-T/Linux-Projects/blob/main/CONTRIBUTING.md) · [JAX contribution guidelines](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/CONTRIBUTING.md)
 
 ## 03 · Practical learning
 
@@ -68,4 +74,4 @@ Open to student research opportunities, AI/ML security and cybersecurity interns
 
 ---
 
-<sub>Aurora Intelligence · Profile V2.5 · Custom repository-hosted vector artwork</sub>
+<sub>Aurora Intelligence · Profile V2.6 · Custom repository-hosted vector artwork</sub>
