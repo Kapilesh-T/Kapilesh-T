@@ -91,4 +91,4 @@ Open to student research opportunities, AI/ML security and cybersecurity interns
 
 ---
 
-<sub>Aurora Intelligence · Profile V2.8 · Custom repository-hosted vector artwork</sub>
+<sub>· Custom repository-hosted vector artwork</sub>
