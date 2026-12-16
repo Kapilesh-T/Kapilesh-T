@@ -28,7 +28,7 @@ My [Linux Projects portfolio](https://github.com/Kapilesh-T/Linux-Projects) cont
 - **[User and Group Management](https://github.com/Kapilesh-T/Linux-Projects/blob/main/%E2%9A%99%EF%B8%8F%20Applied/05-%20USER%20AND%20GROUP%20MANAGEMENT/README.md)** — Lab-scoped Bash account administration with dry-run safeguards, local-record validation and isolated lifecycle tests on Debian, Ubuntu and Kali.
 - **[File Organizer](https://github.com/Kapilesh-T/Linux-Projects/blob/main/%E2%9A%99%EF%B8%8F%20Applied/04-%20FILE%20ORGANIZER/README.md)** — Modular Bash utility with dry-run, logging, undo and a regression test suite.
 - **[System Reporter](https://github.com/Kapilesh-T/Linux-Projects/blob/main/%E2%9A%99%EF%B8%8F%20Applied/03-%20SYSTEM%20REPORTER/README.md)** — System information reporting across hardware, storage, networking and processes.
-- **[Password Generator](https://github.com/Kapilesh-T/Linux-Projects/blob/main/%F0%9F%8C%B1%20Foundational/01-Password%20Generator/README.md)** — Educational Bash utility with configurable length, random generation and strength indication. Recent changes improve numeric input validation and closed-input handling, with added regression tests; latest CI verification is pending.
+- **[Password Generator](https://github.com/Kapilesh-T/Linux-Projects/blob/main/%F0%9F%8C%B1%20Foundational/01-Password%20Generator/README.md)** — Educational Bash utility with configurable length, random generation and strength indication. Recent changes improve numeric input validation and closed-input handling, with added regression tests; the [Bash quality workflow](https://github.com/Kapilesh-T/Linux-Projects/actions/runs/49801502834) passed.
 - **[Linux Cheatsheet](https://github.com/Kapilesh-T/Linux-Projects/blob/main/%F0%9F%8C%B1%20Foundational/02-Linux%20Cheatsheet/README.md)** — Reference notes covering Linux commands, permissions, networking and security.
 
 [Project 05 CI evidence](https://github.com/Kapilesh-T/Linux-Projects/actions/runs/48011684638) — ShellCheck, regression tests and disposable Linux container integration checks passed.
@@ -39,7 +39,7 @@ These are educational projects, some developed with AI assistance. They are not 
 
 ## 02 · JAX inference engineering lab
 
-[JAX Model Inference Benchmark](https://github.com/Kapilesh-T/jax-model-inference-benchmark) — AI-assisted educational implementation comparing NumPy, eager JAX and JIT-compiled inference on synthetic inputs. Includes configurable benchmarks, correctness tests, JSON/CSV reports and a local synthetic inference HTTP demo. [CPU CI history](https://github.com/Kapilesh-T/jax-model-inference-benchmark/actions). [Verified CPU CI](https://github.com/Kapilesh-T/jax-model-inference-benchmark/actions/runs/49720949013) · [v0.1.0 release](https://github.com/Kapilesh-T/jax-model-inference-benchmark/releases/tag/v0.1.0) · [Threat model](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/docs/THREAT_MODEL.md). The local HTTP demo now rejects ambiguous request framing and malformed nested JSON, with additional regression tests. Branch coverage and artifact checksum verification have been configured in CI; validation of these latest changes is pending. Independent learner validation and GPU experiments remain pending.
+[JAX Model Inference Benchmark](https://github.com/Kapilesh-T/jax-model-inference-benchmark) — AI-assisted educational implementation comparing NumPy, eager JAX and JIT-compiled inference on synthetic inputs. Includes configurable benchmarks, correctness tests, JSON/CSV reports and a local synthetic inference HTTP demo. [CPU CI history](https://github.com/Kapilesh-T/jax-model-inference-benchmark/actions). [Verified CPU CI](https://github.com/Kapilesh-T/jax-model-inference-benchmark/actions/runs/49720949013) · [v0.1.0 release](https://github.com/Kapilesh-T/jax-model-inference-benchmark/releases/tag/v0.1.0) · [Threat model](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/docs/THREAT_MODEL.md). The local HTTP demo now rejects ambiguous request framing and malformed nested JSON, with additional regression tests. Branch coverage, committed SHA-256 dependency locking, dependency auditing, CycloneDX SBOM generation and artifact checksum verification passed in [CPU CI](https://github.com/Kapilesh-T/jax-model-inference-benchmark/actions/runs/49802694177). Independent learner validation and GPU experiments remain pending.
 
 ## Engineering practices and evidence
 
@@ -91,4 +91,4 @@ Open to student research opportunities, AI/ML security and cybersecurity interns
 
 ---
 
-<sub>Aurora Intelligence · Profile V2.7 · Custom repository-hosted vector artwork</sub>
+<sub>Aurora Intelligence · Profile V2.8 · Custom repository-hosted vector artwork</sub>
