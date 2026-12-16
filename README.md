@@ -28,12 +28,16 @@ These are educational projects, some developed with AI assistance. They are not 
 
 [Repository CI history](https://github.com/Kapilesh-T/Linux-Projects/actions) · [Security policy](https://github.com/Kapilesh-T/Linux-Projects/blob/main/SECURITY.md)
 
-## 02 · Practical learning
+## 02 · JAX inference engineering lab
+
+[JAX Model Inference Benchmark](https://github.com/Kapilesh-T/jax-model-inference-benchmark) — AI-assisted educational implementation comparing NumPy, eager JAX and JIT-compiled inference on synthetic inputs. Includes correctness tests and a CPU CI workflow. Independent validation, GPU experiments and model serving are pending.
+
+## 03 · Practical learning
 
 - Configured a Kali Linux installation on an external SSD and troubleshot boot, wireless networking and the desktop environment.
 - Practiced security log analysis using sample web access logs, focusing on suspicious request patterns, IP activity and evidence-based findings.
 
-## 03 · Research learning dashboard
+## 04 · Research learning dashboard
 
 ![Learning path: foundations, AI systems and long-term AI security research](assets/research-path.svg)
 
@@ -48,7 +52,7 @@ These are educational projects, some developed with AI assistance. They are not 
 
 AI security, machine learning security, adversarial machine learning, AI red teaming and ethical penetration testing. These are areas of interest, not claims of professional research experience.
 
-## 04 · Learning credentials
+## 05 · Learning credentials
 
 - NVIDIA — AI for All: From Basics to GenAI Practice (certificate of completion, December 2026)
 - Google — Foundations of Cybersecurity (Coursera course completion)
@@ -56,7 +60,7 @@ AI security, machine learning security, adversarial machine learning, AI red tea
 
 [Google Developer profile](https://g.dev/kapilesht) · [NVIDIA Developer Forums profile](https://forums.developer.nvidia.com/u/kapilesh)
 
-## 05 · Opportunities and contact
+## 06 · Opportunities and contact
 
 Open to student research opportunities, AI/ML security and cybersecurity internships, and beginner-friendly open-source collaboration.
 
@@ -64,4 +68,4 @@ Open to student research opportunities, AI/ML security and cybersecurity interns
 
 ---
 
-<sub>Aurora Intelligence · Profile V2.2 · Custom repository-hosted vector artwork</sub>
+<sub>Aurora Intelligence · Profile V2.3 · Custom repository-hosted vector artwork</sub>
