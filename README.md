@@ -30,7 +30,7 @@ These are educational projects, some developed with AI assistance. They are not 
 
 ## 02 · JAX inference engineering lab
 
-[JAX Model Inference Benchmark](https://github.com/Kapilesh-T/jax-model-inference-benchmark) — AI-assisted educational implementation comparing NumPy, eager JAX and JIT-compiled inference on synthetic inputs. Includes correctness tests and a CPU CI workflow. Independent validation, GPU experiments and model serving are pending.
+[JAX Model Inference Benchmark](https://github.com/Kapilesh-T/jax-model-inference-benchmark) — AI-assisted educational implementation comparing NumPy, eager JAX and JIT-compiled inference on synthetic inputs. Includes configurable benchmarks, correctness tests, JSON/CSV reports and a local synthetic inference HTTP demo. [CPU CI history](https://github.com/Kapilesh-T/jax-model-inference-benchmark/actions). Enhanced revision verification, independent validation and GPU experiments remain pending.
 
 ## 03 · Practical learning
 
@@ -56,7 +56,7 @@ AI security, machine learning security, adversarial machine learning, AI red tea
 
 - NVIDIA — AI for All: From Basics to GenAI Practice (certificate of completion, December 2026)
 - Google — Foundations of Cybersecurity (Coursera course completion)
-- Google Developers × NVIDIA — Scale and Serve JAX Models on NVIDIA GPUs (learning badge)
+- Google Developers × NVIDIA — Scale and Serve JAX Models on NVIDIA GPUs (learning badge) — [associated practical project](https://github.com/Kapilesh-T/jax-model-inference-benchmark)
 
 [Google Developer profile](https://g.dev/kapilesht) · [NVIDIA Developer Forums profile](https://forums.developer.nvidia.com/u/kapilesh)
 
@@ -68,4 +68,4 @@ Open to student research opportunities, AI/ML security and cybersecurity interns
 
 ---
 
-<sub>Aurora Intelligence · Profile V2.3 · Custom repository-hosted vector artwork</sub>
+<sub>Aurora Intelligence · Profile V2.4 · Custom repository-hosted vector artwork</sub>
