@@ -14,8 +14,8 @@ I am building foundations in Linux, programming, mathematics and cybersecurity, 
 
 | Project | Engineering focus | Evidence |
 | --- | --- | --- |
-| [Linux Projects](https://github.com/Kapilesh-T/Linux-Projects) | Bash automation, defensive administration, regression testing | [CI](https://github.com/Kapilesh-T/Linux-Projects/actions) · [Releases](https://github.com/Kapilesh-T/Linux-Projects/releases) |
-| [JAX Model Inference Benchmark](https://github.com/Kapilesh-T/jax-model-inference-benchmark) | Numerical correctness, CPU benchmarking, local HTTP input validation | [CI](https://github.com/Kapilesh-T/jax-model-inference-benchmark/actions) · [Methodology](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/docs/METHODOLOGY.md) |
+| [Linux Projects](https://github.com/Kapilesh-T/Linux-Projects) | Bash automation, defensive administration, regression testing | [CI](https://github.com/Kapilesh-T/Linux-Projects/actions/runs/50000969360) · [v1.2.0 release](https://github.com/Kapilesh-T/Linux-Projects/releases/tag/v1.2.0) |
+| [JAX Model Inference Benchmark](https://github.com/Kapilesh-T/jax-model-inference-benchmark) | Numerical correctness, CPU benchmarking, local HTTP input validation | [CI](https://github.com/Kapilesh-T/jax-model-inference-benchmark/actions/runs/50002020147) · [Python prerelease](https://github.com/Kapilesh-T/jax-model-inference-benchmark/releases/tag/v0.2.0rc2) · [GHCR publication](https://github.com/Kapilesh-T/jax-model-inference-benchmark/actions/runs/50002020151) |
 
 [LinkedIn](https://www.linkedin.com/in/kapilesh-t/) · [Google Developer profile](https://g.dev/kapilesht) · [NVIDIA Developer Forums](https://forums.developer.nvidia.com/u/kapilesh)
 
@@ -31,7 +31,7 @@ My [Linux Projects portfolio](https://github.com/Kapilesh-T/Linux-Projects) cont
 - **[Password Generator](https://github.com/Kapilesh-T/Linux-Projects/blob/main/%F0%9F%8C%B1%20Foundational/01-Password%20Generator/README.md)** — Educational Bash utility with configurable length, random generation and strength indication. Recent changes improve numeric input validation and closed-input handling, with added regression tests; the [Bash quality workflow](https://github.com/Kapilesh-T/Linux-Projects/actions/runs/49801502834) passed.
 - **[Linux Cheatsheet](https://github.com/Kapilesh-T/Linux-Projects/blob/main/%F0%9F%8C%B1%20Foundational/02-Linux%20Cheatsheet/README.md)** — Reference notes covering Linux commands, permissions, networking and security.
 
-[Project 05 CI evidence](https://github.com/Kapilesh-T/Linux-Projects/actions/runs/48011684638) — ShellCheck, regression tests and disposable Linux container integration checks passed.
+[Project 05 CI evidence](https://github.com/Kapilesh-T/Linux-Projects/actions/runs/50000969442) — account-management validation passed. [Linux v1.2.0](https://github.com/Kapilesh-T/Linux-Projects/releases/tag/v1.2.0) includes a source archive and SHA-256 checksum; all four release validation workflows passed. [File Organizer regression evidence](https://github.com/Kapilesh-T/Linux-Projects/actions/runs/50000214571) includes rejection of unsafe destination permissions in both preview and real execution.
 
 These are educational projects, some developed with AI assistance. They are not production security tools. See the individual project documentation for implementation scope and test evidence.
 
@@ -39,7 +39,14 @@ These are educational projects, some developed with AI assistance. They are not 
 
 ## 02 · JAX inference engineering lab
 
-[JAX Model Inference Benchmark](https://github.com/Kapilesh-T/jax-model-inference-benchmark) — AI-assisted educational implementation comparing NumPy, eager JAX and JIT-compiled inference on synthetic inputs. Includes configurable benchmarks, correctness tests, JSON/CSV reports and a local synthetic inference HTTP demo. [CPU CI history](https://github.com/Kapilesh-T/jax-model-inference-benchmark/actions). [Verified CPU CI](https://github.com/Kapilesh-T/jax-model-inference-benchmark/actions/runs/49720949013) · [v0.1.0 release](https://github.com/Kapilesh-T/jax-model-inference-benchmark/releases/tag/v0.1.0) · [Threat model](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/docs/THREAT_MODEL.md). The local HTTP demo now rejects ambiguous request framing and malformed nested JSON, with additional regression tests. Branch coverage, committed SHA-256 dependency locking, dependency auditing, CycloneDX SBOM generation and artifact checksum verification passed in [CPU CI](https://github.com/Kapilesh-T/jax-model-inference-benchmark/actions/runs/49802694177). Independent learner validation and GPU experiments remain pending.
+[JAX Model Inference Benchmark](https://github.com/Kapilesh-T/jax-model-inference-benchmark) — AI-assisted educational implementation comparing NumPy, eager JAX and JIT-compiled inference on synthetic inputs. Includes numerical correctness tests, JSON/CSV reports, and a local synthetic HTTP inference demo with request validation.
+
+- [CPU validation](https://github.com/Kapilesh-T/jax-model-inference-benchmark/actions/runs/50002020147) — passing tests and dependency audit; earlier verified CI reported 25 tests and 94% combined branch coverage.
+- [Python v0.2.0rc2 prerelease](https://github.com/Kapilesh-T/jax-model-inference-benchmark/releases/tag/v0.2.0rc2) — validated wheel, source distribution and SHA-256 checksum file.
+- [GHCR container publication](https://github.com/Kapilesh-T/jax-model-inference-benchmark/actions/runs/50002020151) — successful build, non-root smoke test, strict Trivy gate (zero reported HIGH/CRITICAL findings in that scan), and registry push. Image: `ghcr.io/kapilesh-t/jax-model-inference-benchmark:sha-c083f456955403cef20dcef0a5a47ccc96ae4ba9`.
+- [Threat model](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/docs/THREAT_MODEL.md) · [Methodology](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/docs/METHODOLOGY.md) · [Reproducibility](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/docs/REPRODUCIBILITY.md) — hash-locked dependencies, CycloneDX SBOM and CI artifact checksums.
+
+The scan is point-in-time evidence, not a security guarantee. Public container visibility, independent learner validation and GPU experiments are not claimed.
 
 ## Engineering practices and evidence
 
