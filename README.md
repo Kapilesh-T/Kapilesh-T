@@ -15,8 +15,8 @@ Building foundations in Python, Linux, networking, statistics and machine learni
 
 | Project | What to inspect | Evidence |
 | --- | --- | --- |
-| [Linux Projects](https://github.com/Kapilesh-T/Linux-Projects) | Five Bash/Linux learning projects; safe file operations, account administration and regression testing | [v1.2.2](https://github.com/Kapilesh-T/Linux-Projects/releases/tag/v1.2.2) · [Current source CI](https://github.com/Kapilesh-T/Linux-Projects/actions/runs/50240325274) · [Provenance verification](https://github.com/Kapilesh-T/Linux-Projects/actions/runs/50239757551) |
-| [JAX Model Inference Benchmark](https://github.com/Kapilesh-T/jax-model-inference-benchmark) | Synthetic dense inference, NumPy/JAX correctness, synchronized CPU timings and local HTTP input validation | [34 passing CPU tests](https://github.com/Kapilesh-T/jax-model-inference-benchmark/actions/runs/50239809996) · [v0.2.0rc4](https://github.com/Kapilesh-T/jax-model-inference-benchmark/releases/tag/v0.2.0rc4) · [Package and container verification](https://github.com/Kapilesh-T/jax-model-inference-benchmark/actions/runs/50239810094) |
+| [Linux Projects](https://github.com/Kapilesh-T/Linux-Projects) | Five Bash/Linux learning projects; safe file operations, account administration and regression testing | [v1.2.3](https://github.com/Kapilesh-T/Linux-Projects/releases/tag/v1.2.3) · [Source CI](https://github.com/Kapilesh-T/Linux-Projects/actions/runs/50241330725) · [Release provenance checks](https://github.com/Kapilesh-T/Linux-Projects/actions/runs/50241330984) |
+| [JAX Model Inference Benchmark](https://github.com/Kapilesh-T/jax-model-inference-benchmark) | Synthetic dense inference, NumPy/JAX correctness, synchronized CPU timings and local HTTP input validation | [37 passing CPU tests](https://github.com/Kapilesh-T/jax-model-inference-benchmark/actions/runs/50242011806) · [Published releases](https://github.com/Kapilesh-T/jax-model-inference-benchmark/releases) |
 
 ### Linux engineering lab
 
@@ -24,11 +24,11 @@ Building foundations in Python, Linux, networking, statistics and machine learni
 
 - File Organizer: dry-run, duplicate-safe moves, undo, regression tests for permissive umask and unsafe paths.
 - Account management: restricted lab operations, fixture tests and [disposable container integration checks](https://github.com/Kapilesh-T/Linux-Projects/actions/runs/50239694755).
-- The v1.2.2 source archive has checked SHA-256 and build provenance; later source safety changes have their own CI evidence. See the [security policy](https://github.com/Kapilesh-T/Linux-Projects/blob/main/SECURITY.md) and current CI for scope.
+- The v1.2.3 source archive has checked SHA-256 and build provenance. See the [security policy](https://github.com/Kapilesh-T/Linux-Projects/blob/main/SECURITY.md) and current CI for scope.
 
 ### JAX inference engineering lab
 
-- NumPy, eager JAX and JIT inference comparisons; initialization, placement and compilation timed separately.
+- NumPy, eager JAX and JIT inference comparisons; initialization, placement and compilation timed separately. Five fresh-process runs with 200 samples per backend; raw samples and within-/between-run summaries retained. Local HTTP demo uses bounded workers and a connection deadline.
 - [Methodology](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/docs/METHODOLOGY.md) · [Threat model](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/docs/THREAT_MODEL.md) · [Reproducibility](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/docs/REPRODUCIBILITY.md).
 - External NVIDIA data and analytical estimates are distinguished from actual CPU results. No measured NVIDIA GPU performance is claimed.
 
