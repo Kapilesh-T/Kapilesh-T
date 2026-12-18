@@ -15,7 +15,7 @@ Building foundations in Python, Linux, cybersecurity, mathematics and trustworth
 
 | Project | Focus | Evidence |
 | --- | --- | --- |
-| [Linux Projects](https://github.com/Kapilesh-T/Linux-Projects) | Five Bash and Linux learning projects; defensive administration and regression testing | [v1.2.0 release](https://github.com/Kapilesh-T/Linux-Projects/releases/tag/v1.2.0) · [latest Linux checks](https://github.com/Kapilesh-T/Linux-Projects/actions/workflows/bash-ci.yml) |
+| [Linux Projects](https://github.com/Kapilesh-T/Linux-Projects) | Five Bash and Linux learning projects; defensive administration and regression testing | [v1.2.1 release](https://github.com/Kapilesh-T/Linux-Projects/releases/tag/v1.2.1) · [Bash CI](https://github.com/Kapilesh-T/Linux-Projects/actions/runs/50234621209) |
 | [JAX Model Inference Benchmark](https://github.com/Kapilesh-T/jax-model-inference-benchmark) | NumPy/JAX correctness, CPU benchmarking and HTTP input validation | [CPU CI (29 passing tests)](https://github.com/Kapilesh-T/jax-model-inference-benchmark/actions/runs/50233432748) · [Python v0.2.0rc3](https://github.com/Kapilesh-T/jax-model-inference-benchmark/releases/tag/v0.2.0rc3) · [scanned GHCR publication](https://github.com/Kapilesh-T/jax-model-inference-benchmark/actions/runs/50233432708) |
 
 ### Linux engineering lab
@@ -25,8 +25,8 @@ Building foundations in Python, Linux, cybersecurity, mathematics and trustworth
 [User and Group Management](https://github.com/Kapilesh-T/Linux-Projects/blob/main/%E2%9A%99%EF%B8%8F%20Applied/05-%20USER%20AND%20GROUP%20MANAGEMENT/README.md) · [File Organizer](https://github.com/Kapilesh-T/Linux-Projects/blob/main/%E2%9A%99%EF%B8%8F%20Applied/04-%20FILE%20ORGANIZER/README.md) · [System Reporter](https://github.com/Kapilesh-T/Linux-Projects/blob/main/%E2%9A%99%EF%B8%8F%20Applied/03-%20SYSTEM%20REPORTER/README.md) · [Password Generator](https://github.com/Kapilesh-T/Linux-Projects/blob/main/%F0%9F%8C%B1%20Foundational/01-Password%20Generator/README.md) · [Linux Cheatsheet](https://github.com/Kapilesh-T/Linux-Projects/blob/main/%F0%9F%8C%B1%20Foundational/02-Linux%20Cheatsheet/README.md)
 
 - Dry-run safeguards, no-clobber file operations, logging, undo and input validation.
-- [Account-management integration tests](https://github.com/Kapilesh-T/Linux-Projects/actions/runs/50080778069) and [File Organizer regression tests](https://github.com/Kapilesh-T/Linux-Projects/actions/runs/50080778017). New installer/uninstaller regression coverage is under [current CI verification](https://github.com/Kapilesh-T/Linux-Projects/actions/workflows/bash-ci.yml).
-- [v1.2.0 historical release archive](https://github.com/Kapilesh-T/Linux-Projects/releases/tag/v1.2.0) has a SHA-256 checksum. Its tag predates newer File Organizer fixes; check the [current CI workflow](https://github.com/Kapilesh-T/Linux-Projects/actions/workflows/bash-ci.yml) for present source status.
+- [Account-management integration tests](https://github.com/Kapilesh-T/Linux-Projects/actions/runs/50080778069) and [File Organizer regression tests](https://github.com/Kapilesh-T/Linux-Projects/actions/runs/50080778017). New installer/uninstaller regression coverage [passed CI](https://github.com/Kapilesh-T/Linux-Projects/actions/runs/50234621209).
+- [v1.2.1 source release](https://github.com/Kapilesh-T/Linux-Projects/releases/tag/v1.2.1) includes the latest File Organizer installer tests and safety fixes. Its [publishing workflow](https://github.com/Kapilesh-T/Linux-Projects/actions/runs/50234731975) successfully re-downloaded and SHA-256-verified the published archive. Older release tags remain historical.
 
 ### JAX inference engineering lab
 
