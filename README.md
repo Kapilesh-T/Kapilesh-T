@@ -15,8 +15,8 @@ Building foundations in Python, Linux, cybersecurity, mathematics and trustworth
 
 | Project | Focus | Evidence |
 | --- | --- | --- |
-| [Linux Projects](https://github.com/Kapilesh-T/Linux-Projects) | Five Bash and Linux learning projects; defensive administration and regression testing | [v1.2.0 release](https://github.com/Kapilesh-T/Linux-Projects/releases/tag/v1.2.0) · [CI](https://github.com/Kapilesh-T/Linux-Projects/actions/runs/50000969360) |
-| [JAX Model Inference Benchmark](https://github.com/Kapilesh-T/jax-model-inference-benchmark) | NumPy/JAX correctness, CPU benchmarking and HTTP input validation | [CPU CI](https://github.com/Kapilesh-T/jax-model-inference-benchmark/actions/runs/50002020147) · [Python prerelease](https://github.com/Kapilesh-T/jax-model-inference-benchmark/releases/tag/v0.2.0rc2) · [GHCR](https://github.com/Kapilesh-T/jax-model-inference-benchmark/actions/runs/50002020151) |
+| [Linux Projects](https://github.com/Kapilesh-T/Linux-Projects) | Five Bash and Linux learning projects; defensive administration and regression testing | [v1.2.0 release](https://github.com/Kapilesh-T/Linux-Projects/releases/tag/v1.2.0) · [latest Linux checks](https://github.com/Kapilesh-T/Linux-Projects/actions/workflows/bash-ci.yml) |
+| [JAX Model Inference Benchmark](https://github.com/Kapilesh-T/jax-model-inference-benchmark) | NumPy/JAX correctness, CPU benchmarking and HTTP input validation | [CPU CI (29 passing tests)](https://github.com/Kapilesh-T/jax-model-inference-benchmark/actions/runs/50233432748) · [Python v0.2.0rc3](https://github.com/Kapilesh-T/jax-model-inference-benchmark/releases/tag/v0.2.0rc3) · [scanned GHCR publication](https://github.com/Kapilesh-T/jax-model-inference-benchmark/actions/runs/50233432708) |
 
 ### Linux engineering lab
 
@@ -25,15 +25,15 @@ Building foundations in Python, Linux, cybersecurity, mathematics and trustworth
 [User and Group Management](https://github.com/Kapilesh-T/Linux-Projects/blob/main/%E2%9A%99%EF%B8%8F%20Applied/05-%20USER%20AND%20GROUP%20MANAGEMENT/README.md) · [File Organizer](https://github.com/Kapilesh-T/Linux-Projects/blob/main/%E2%9A%99%EF%B8%8F%20Applied/04-%20FILE%20ORGANIZER/README.md) · [System Reporter](https://github.com/Kapilesh-T/Linux-Projects/blob/main/%E2%9A%99%EF%B8%8F%20Applied/03-%20SYSTEM%20REPORTER/README.md) · [Password Generator](https://github.com/Kapilesh-T/Linux-Projects/blob/main/%F0%9F%8C%B1%20Foundational/01-Password%20Generator/README.md) · [Linux Cheatsheet](https://github.com/Kapilesh-T/Linux-Projects/blob/main/%F0%9F%8C%B1%20Foundational/02-Linux%20Cheatsheet/README.md)
 
 - Dry-run safeguards, no-clobber file operations, logging, undo and input validation.
-- [Account-management integration tests](https://github.com/Kapilesh-T/Linux-Projects/actions/runs/50000969442) and [File Organizer regression tests](https://github.com/Kapilesh-T/Linux-Projects/actions/runs/50000214571).
-- Release archive with SHA-256 checksum; all four release checks passed.
+- [Account-management integration tests](https://github.com/Kapilesh-T/Linux-Projects/actions/runs/50080778069) and [File Organizer regression tests](https://github.com/Kapilesh-T/Linux-Projects/actions/runs/50080778017). New installer/uninstaller regression coverage is under [current CI verification](https://github.com/Kapilesh-T/Linux-Projects/actions/workflows/bash-ci.yml).
+- [v1.2.0 historical release archive](https://github.com/Kapilesh-T/Linux-Projects/releases/tag/v1.2.0) has a SHA-256 checksum. Its tag predates newer File Organizer fixes; check the [current CI workflow](https://github.com/Kapilesh-T/Linux-Projects/actions/workflows/bash-ci.yml) for present source status.
 
 ### JAX inference engineering lab
 
 - Synthetic NumPy, eager JAX and JIT comparisons; JSON/CSV benchmark results and a local HTTP demo.
-- Earlier [CPU CI](https://github.com/Kapilesh-T/jax-model-inference-benchmark/actions/runs/49999529490): 25 tests passed, 94% combined branch coverage.
-- [Python v0.2.0rc2](https://github.com/Kapilesh-T/jax-model-inference-benchmark/releases/tag/v0.2.0rc2): wheel, source distribution and SHA-256 checksums.
-- [Container publication](https://github.com/Kapilesh-T/jax-model-inference-benchmark/actions/runs/50002020151): successful non-root smoke test and strict Trivy scan with zero reported HIGH/CRITICAL findings at publication.
+- Latest [CPU CI](https://github.com/Kapilesh-T/jax-model-inference-benchmark/actions/runs/50233432748): 29 tests passed, dependency audit succeeded, and CycloneDX SBOM plus artifact checksums were generated.
+- [Python v0.2.0rc3](https://github.com/Kapilesh-T/jax-model-inference-benchmark/releases/tag/v0.2.0rc3): verified wheel, source distribution and SHA-256 checksums, built with hash-locked build tools.
+- [Container publication](https://github.com/Kapilesh-T/jax-model-inference-benchmark/actions/runs/50233432708): successful non-root smoke test, HIGH/CRITICAL Trivy gate and verified GHCR manifest digest for the release commit.
 - [Threat model](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/docs/THREAT_MODEL.md) · [Methodology](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/docs/METHODOLOGY.md) · [Reproducibility](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/docs/REPRODUCIBILITY.md).
 
 ## Learning credentials
