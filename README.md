@@ -1,35 +1,61 @@
 # Hi, I'm Kapilesh T
 
-I'm a first-year CSE undergraduate at SNS College of Technology, Coimbatore. I'm interested in AI security and want to understand how machine learning systems fail, how to test them, and how to make them safer.
+I'm a first-year CSE student at SNS College of Technology, Coimbatore, interested in AI security and how machine learning systems fail. I'm learning Python, Linux, statistics and machine learning to build the foundations for AI security research.
 
-I'm currently building my foundations in Linux, Python, statistics, machine learning and DevSecOps. I'm also preparing for the IIT Madras BS in Data Science and Applications qualifier (not yet admitted to the Foundation level).
-
-## Projects
-
-### [Linux Projects](https://github.com/Kapilesh-T/Linux-Projects)
-
-Five Linux learning projects covering Bash scripting, password generation, Linux commands, system reporting, file organization, and user and group management. The scripts include safeguards such as dry runs, duplicate-safe file moves, undo journals and account validation.
-
-[Tests](https://github.com/Kapilesh-T/Linux-Projects/actions) · [Latest release](https://github.com/Kapilesh-T/Linux-Projects/releases/latest) · [Source ZIP](https://github.com/Kapilesh-T/Linux-Projects/archive/refs/heads/main.zip)
-
-### [JAX Model Inference Benchmark](https://github.com/Kapilesh-T/jax-model-inference-benchmark)
-
-An educational CPU inference benchmark and a small offline experiment on the robustness of a digits classifier. It covers numerical correctness, synchronized CPU timing, a local synthetic serving demo and five-seed FGSM/PGD evaluations.
-
-[Robustness results](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/docs/ROBUSTNESS.md) · [Latest release](https://github.com/Kapilesh-T/jax-model-inference-benchmark/releases/latest) · [Source ZIP](https://github.com/Kapilesh-T/jax-model-inference-benchmark/archive/refs/heads/main.zip)
-
-Both repositories include tests and reproducibility evidence. The JAX project uses hash-locked dependencies; details and limitations are documented in each repository. These are learning projects, not production security tools, independent research or measured GPU benchmarks. Development and remediation have been AI-assisted; independent understanding and reproduction are still part of my learning goals.
-
-## What I'm working toward
-
-- Strengthen my Python, mathematics and machine learning fundamentals.
-- Understand every part of the existing projects through independent code walkthroughs, testing and debugging.
-- Reproduce the robustness experiments myself and learn to evaluate ML systems responsibly.
-
-I'm interested in student research, AI security, cybersecurity and AI/ML internships, and beginner-friendly open-source contributions.
-
-## Connect with me
+I'm also preparing for the IIT Madras BS in Data Science and Applications qualifier (not yet admitted to the Foundation level).
 
 [LinkedIn](https://www.linkedin.com/in/kapilesh-t/) · [Google Developer profile](https://g.dev/kapilesht) · [NVIDIA Developer Forums](https://forums.developer.nvidia.com/u/kapilesh)
 
-My learning activities and course credentials are listed on LinkedIn and my Google Developer profile.
+## Projects
+
+### [JAX Model Inference Benchmark](https://github.com/Kapilesh-T/jax-model-inference-benchmark)
+
+**Python · JAX · NumPy · ML security**
+
+An educational CPU benchmark and a small, offline experiment testing how changes to an image affect a handwritten-digit classifier.
+
+- **Benchmark:** compare NumPy, eager JAX and compiled JAX against a reference calculation; record CPU latency and throughput.
+- **ML security:** evaluate two adversarial methods (FGSM and PGD) on a toy classifier across five seeds.
+- **Defensive engineering:** validate inputs, load model weights without pickle, and use hash-verified dependencies and regression tests.
+
+The classifier uses 8×8 grayscale images from the digits dataset. The experiment measures accuracy on held-out data before and after bounded pixel changes.
+
+| Recorded condition | Mean accuracy |
+| --- | ---: |
+| Clean images | 93.89% |
+| PGD, epsilon = 0.10 | 60.00% |
+| PGD, epsilon = 0.20 | 5.22% |
+
+These are documented five-seed CPU results on this small educational model; epsilon is the maximum pixel change on a normalized 0–1 scale. They are not a general security assessment.
+
+[Accuracy graph and raw results](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/docs/ROBUSTNESS.md) · [CPU benchmark results](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/docs/CPU_RESULTS.md) · [Threat model](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/docs/THREAT_MODEL.md)
+
+[Tests](https://github.com/Kapilesh-T/jax-model-inference-benchmark/actions) · [Latest release](https://github.com/Kapilesh-T/jax-model-inference-benchmark/releases/latest) · [Source ZIP](https://github.com/Kapilesh-T/jax-model-inference-benchmark/archive/refs/heads/main.zip)
+
+### [Linux Projects](https://github.com/Kapilesh-T/Linux-Projects)
+
+**Bash · Linux · Defensive automation**
+
+Five educational projects for everyday Linux tasks.
+
+| Project | Focus |
+| --- | --- |
+| Password Generator | Generate configurable passwords |
+| Linux Cheatsheet | Reference commands and concepts |
+| System Reporter | Inspect system and resource information |
+| File Organizer | Categorize files safely, with dry-run and undo |
+| User and Group Management | Validate and manage local accounts in a lab |
+
+The scripts use safeguards such as dry-run previews, duplicate-safe moves, undo journals and account validation. Four tools include regression tests; the account-management project also defines isolated lifecycle checks.
+
+[Project index and usage](https://github.com/Kapilesh-T/Linux-Projects#project-index) · [Tests](https://github.com/Kapilesh-T/Linux-Projects/actions) · [Latest release](https://github.com/Kapilesh-T/Linux-Projects/releases/latest) · [Source ZIP](https://github.com/Kapilesh-T/Linux-Projects/archive/refs/heads/main.zip)
+
+## Current learning goals
+
+- Strengthen Python, mathematics and machine learning fundamentals.
+- Walk through, test and debug the existing code independently.
+- Reproduce the classifier robustness experiment and understand its limitations.
+
+Development and remediation have been AI-assisted. These are learning projects, not independent research, production security tools or measured GPU benchmarks. Personal code review and experiment reproduction are still learning milestones.
+
+I'm open to student research opportunities, AI security, cybersecurity and AI/ML internships, and beginner-friendly open-source contributions.
