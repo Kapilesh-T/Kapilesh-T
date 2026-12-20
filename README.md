@@ -12,6 +12,8 @@ I'm also preparing for the IIT Madras BS in Data Science and Applications qualif
 
 **Python · JAX · NumPy · ML security**
 
+[Project website](https://kapilesh-t.github.io/jax-model-inference-benchmark/) · [Project wiki](https://github.com/Kapilesh-T/jax-model-inference-benchmark/wiki)
+
 An educational CPU benchmark and a small, offline experiment testing how changes to an image affect a handwritten-digit classifier.
 
 - **Benchmark:** compare NumPy, eager JAX and compiled JAX against a reference calculation; record CPU latency and throughput.
@@ -35,6 +37,8 @@ These are documented five-seed CPU results on this small educational model; epsi
 ### [Linux Projects](https://github.com/Kapilesh-T/Linux-Projects)
 
 **Bash · Linux · Defensive automation**
+
+[Visual project gallery](https://kapilesh-t.github.io/Linux-Projects/) · [Project wiki](https://github.com/Kapilesh-T/Linux-Projects/wiki)
 
 Five educational projects for everyday Linux tasks.
 
