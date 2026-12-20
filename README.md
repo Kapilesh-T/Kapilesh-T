@@ -1,35 +1,35 @@
-# Kapilesh T
+# Hi, I'm Kapilesh T
 
-**CSE undergraduate | Linux and DevSecOps foundations | Learning AI security**
+I'm a first-year CSE undergraduate at SNS College of Technology, Coimbatore. I'm interested in AI security and want to understand how machine learning systems fail, how to test them, and how to make them safer.
 
-SNS College of Technology, Coimbatore · First year  
-IIT Madras BS in Data Science and Applications — Qualifier stage (not Foundation admission).
+I'm currently building my foundations in Linux, Python, statistics, machine learning and DevSecOps. I'm also preparing for the IIT Madras BS in Data Science and Applications qualifier (not yet admitted to the Foundation level).
 
-My portfolio contains five Linux learning projects and a JAX CPU inference benchmark with an offline digits-classifier robustness experiment. They demonstrate tested automation, basic defensive controls and reproducible measurements. They do not establish production security, independent research or measured GPU performance. I am learning Python, statistics, machine learning and AI security.
+## Projects
+
+### [Linux Projects](https://github.com/Kapilesh-T/Linux-Projects)
+
+Five Linux learning projects covering Bash scripting, password generation, Linux commands, system reporting, file organization, and user and group management. The scripts include safeguards such as dry runs, duplicate-safe file moves, undo journals and account validation.
+
+[Tests](https://github.com/Kapilesh-T/Linux-Projects/actions) · [Latest release](https://github.com/Kapilesh-T/Linux-Projects/releases/latest) · [Source ZIP](https://github.com/Kapilesh-T/Linux-Projects/archive/refs/heads/main.zip)
+
+### [JAX Model Inference Benchmark](https://github.com/Kapilesh-T/jax-model-inference-benchmark)
+
+An educational CPU inference benchmark and a small offline experiment on the robustness of a digits classifier. It covers numerical correctness, synchronized CPU timing, a local synthetic serving demo and five-seed FGSM/PGD evaluations.
+
+[Robustness results](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/docs/ROBUSTNESS.md) · [Latest release](https://github.com/Kapilesh-T/jax-model-inference-benchmark/releases/latest) · [Source ZIP](https://github.com/Kapilesh-T/jax-model-inference-benchmark/archive/refs/heads/main.zip)
+
+Both repositories include tests and reproducibility evidence. The JAX project uses hash-locked dependencies; details and limitations are documented in each repository. These are learning projects, not production security tools, independent research or measured GPU benchmarks. Development and remediation have been AI-assisted; independent understanding and reproduction are still part of my learning goals.
+
+## What I'm working toward
+
+- Strengthen my Python, mathematics and machine learning fundamentals.
+- Understand every part of the existing projects through independent code walkthroughs, testing and debugging.
+- Reproduce the robustness experiments myself and learn to evaluate ML systems responsibly.
+
+I'm interested in student research, AI security, cybersecurity and AI/ML internships, and beginner-friendly open-source contributions.
+
+## Connect with me
 
 [LinkedIn](https://www.linkedin.com/in/kapilesh-t/) · [Google Developer profile](https://g.dev/kapilesht) · [NVIDIA Developer Forums](https://forums.developer.nvidia.com/u/kapilesh)
 
-## Selected projects
-
-Use the source ZIP for current code and the release link for a fixed, validated snapshot.
-
-| Project | What it demonstrates | Evidence |
-| --- | --- | --- |
-| [Linux Projects](https://github.com/Kapilesh-T/Linux-Projects) | Five Linux learning projects: Bash automation, file safety, account administration and system reporting | [Tests](https://github.com/Kapilesh-T/Linux-Projects/actions) · [Latest release](https://github.com/Kapilesh-T/Linux-Projects/releases/latest) · [Source ZIP](https://github.com/Kapilesh-T/Linux-Projects/archive/refs/heads/main.zip) |
-| [JAX Model Inference Benchmark](https://github.com/Kapilesh-T/jax-model-inference-benchmark) | Synthetic dense inference, CPU benchmarking and a bounded offline FGSM/PGD study | [Robustness results](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/docs/ROBUSTNESS.md) · [Latest release](https://github.com/Kapilesh-T/jax-model-inference-benchmark/releases/latest) · [Source ZIP](https://github.com/Kapilesh-T/jax-model-inference-benchmark/archive/refs/heads/main.zip) |
-
-### Technical highlights
-
-- Linux: dry-run safeguards, duplicate-safe moves, undo journals and account validation.
-- JAX: numerical correctness checks, synchronized CPU timing, a loopback-only synthetic serving demo, and five-seed robustness measurements on an educational digits classifier.
-- Evidence: hash-locked dependencies, regression tests and point-in-time security scans. See the individual repositories for methodology and limitations.
-
-Learning activities and credentials are listed on my [LinkedIn](https://www.linkedin.com/in/kapilesh-t/) and [Google Developer profile](https://g.dev/kapilesht). Course completion is not professional certification or proof of research experience.
-
-## Next learning goals
-
-The current repositories demonstrate foundational engineering and an AI-assisted adversarial-ML learning experiment, not original or independent research. Next steps are unaided code walkthroughs, personal experiment reproduction and AI-security fundamentals.
-
-Development and remediation are AI-assisted. These are educational tools; successful CI is not a guarantee of security or independently demonstrated learner understanding.
-
-Open to student research, cybersecurity and AI/ML internships, and beginner-friendly open-source collaboration.
+My learning activities and course credentials are listed on LinkedIn and my Google Developer profile.
