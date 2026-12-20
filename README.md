@@ -4,7 +4,7 @@ I'm a first-year CSE student at SNS College of Technology, Coimbatore, intereste
 
 I'm also preparing for the IIT Madras BS in Data Science and Applications qualifier (not yet admitted to the Foundation level).
 
-[LinkedIn](https://www.linkedin.com/in/kapilesh-t/) · [Google Developer profile](https://g.dev/kapilesht) · [NVIDIA Developer Forums](https://forums.developer.nvidia.com/u/kapilesh)
+[LinkedIn](https://www.linkedin.com/in/kapilesh-t/) · [Google Developer profile](https://g.dev/kapilesht) · [NVIDIA Developer Forums](https://forums.developer.nvidia.com/u/kapilesh) · [DEV Community](https://dev.to/kapilesh)
 
 ## Projects
 
@@ -53,6 +53,13 @@ Five educational projects for everyday Linux tasks.
 The scripts use safeguards such as dry-run previews, duplicate-safe moves, undo journals and account validation. Four tools include regression tests; the account-management project also defines isolated lifecycle checks.
 
 [Project index and usage](https://github.com/Kapilesh-T/Linux-Projects#project-index) · [Tests](https://github.com/Kapilesh-T/Linux-Projects/actions) · [Latest release](https://github.com/Kapilesh-T/Linux-Projects/releases/latest) · [Source ZIP](https://github.com/Kapilesh-T/Linux-Projects/archive/refs/heads/main.zip)
+
+## Hands-on learning notes
+
+- [Testing Bash file organizer dry-run mode in Termux](https://dev.to/kapilesh/testing-bash-file-organizer-dry-run-mode-in-termux-462n) — two sample files were classified correctly, with zero reported errors; both remained in the original temporary directory.
+- [JAX JIT on a CPU: first-call vs second-call timing experiment](https://dev.to/kapilesh/jax-jit-on-a-cpu-my-first-call-vs-second-call-timing-experiment-4mmf) — a small Google Colab exercise (13.26 ms first timed call, 1.33 ms second). This is not a full repository benchmark or a universal speedup claim.
+
+The articles were AI-drafted from my own documented practical tests and contain explicit AI disclosure. Wider independent review and experiment reproduction remain ongoing.
 
 ## Current learning goals
 
