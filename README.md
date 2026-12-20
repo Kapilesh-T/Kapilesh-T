@@ -1,8 +1,8 @@
 # Kapilesh T
 
-![Kapilesh T — aspiring AI security researcher](assets/aurora-hero.svg)
+![Kapilesh T — Linux and DevSecOps foundations; learning AI security](assets/aurora-hero.svg)
 
-**CSE undergraduate | Learning AI security and defensive cybersecurity**
+**CSE undergraduate | Linux and DevSecOps foundations | Learning AI security**
 
 SNS College of Technology, Coimbatore · First year  
 IIT Madras BS in Data Science and Applications — Qualifier stage (not Foundation admission).
@@ -24,15 +24,7 @@ Building foundations in Python, Linux, networking, statistics and machine learni
 - JAX: NumPy, eager JAX and JIT correctness and synchronized CPU timing; initialization and compilation measured separately. [Methodology](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/docs/METHODOLOGY.md) · [Threat model](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/docs/THREAT_MODEL.md) · [Reproducibility](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/docs/REPRODUCIBILITY.md).
 - Packaging: hash-locked dependencies, CI regression checks and point-in-time security scanning. Detailed [JAX release evidence](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/docs/RELEASE_0.2.0.md) is maintained in the project. No measured NVIDIA GPU speedup or original adversarial-ML research is claimed.
 
-## Learning credentials
-
-| Credential | Evidence |
-| --- | --- |
-| NVIDIA — AI for All: From Basics to GenAI Practice (Dec 2026) | Course completion certificate; no public verification URL supplied |
-| Google — Foundations of Cybersecurity | [Official Coursera course](https://www.coursera.org/learn/foundations-of-cybersecurity); personal verification URL unavailable |
-| Google Developers × NVIDIA — Scale and Serve JAX Models on NVIDIA GPUs | Learning badge; [developer profile](https://g.dev/kapilesht), not a verified badge-specific URL |
-
-These are learning credentials, not professional certifications.
+Learning activities and credentials are listed on my [LinkedIn](https://www.linkedin.com/in/kapilesh-t/) and [Google Developer profile](https://g.dev/kapilesht). Course completion is not professional certification or proof of research experience.
 
 ## Next learning goals
 
