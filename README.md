@@ -1,6 +1,6 @@
 # Hi, I'm Kapilesh T
 
-I'm a first-year CSE student at SNS College of Technology, Coimbatore, interested in AI security and how machine learning systems fail. I'm learning Python, Linux, statistics and machine learning to build the foundations for AI security research.
+I'm a first-year Computer Science and Engineering student at SNS College of Technology, Coimbatore, specializing in Internet of Things, Cyber Security and Blockchain Technology, and interested in AI security and how machine learning systems fail. I'm learning Python, Linux, statistics and machine learning to build the foundations for AI security research.
 
 I'm also preparing for the IIT Madras BS in Data Science and Applications qualifier (not yet admitted to the Foundation level).
 
@@ -8,11 +8,12 @@ I'm also preparing for the IIT Madras BS in Data Science and Applications qualif
 
 ## NVIDIA Developer community and AI learning
 
-I participate in the NVIDIA Developer Forums as a student learning AI deployment and GPU inference. On December 9, 2026, I completed NVIDIA's **AI for All: From Basics to GenAI Practice** course. My Google Developer Program learning badge for **Scale and Serve JAX Models on NVIDIA GPUs** is a separate credential.
+I participate in the NVIDIA Developer Forums as a student learning AI deployment and GPU inference. On December 9, 2026, I completed NVIDIA's **AI for All: From Basics to GenAI Practice** course. My Google Developer Program learning badge for **Scale and Serve JAX Models on NVIDIA GPUs** is a separate credential. I also earned the **Google Cloud & NVIDIA community member** badge on November 10, 2026, which recognizes community membership, not a course or professional certification.
 
 - [Kapilesh T's NVIDIA Developer Forums profile](https://forums.developer.nvidia.com/u/kapilesh)
 - [My JAX GPU benchmarking discussion](https://forums.developer.nvidia.com/t/how-should-i-benchmark-jax-dense-inference-on-nvidia-gpus-after-a-cpu-baseline/392964) — seeking guidance on synchronized timing, precision and reproducibility before conducting a controlled GPU benchmark.
 - [NVIDIA course certificate on LinkedIn](https://www.linkedin.com/in/kapilesh-t/details/certifications/) · [Google learning badge](https://me.developers.google.com/badges/playlists/scale-and-serve-jax-models-on-nvidia-gpus?u=kapilesht)
+- [Google Cloud & NVIDIA community member badge](https://me.developers.google.com/badges/nvidia-developer?u=kapilesht) — community participation.
 
 My connection to NVIDIA is through learning and developer-community participation, not employment or professional certification. Actual NVIDIA GPU benchmark measurements remain pending.
 
