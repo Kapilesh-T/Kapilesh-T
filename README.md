@@ -54,6 +54,16 @@ The scripts use safeguards such as dry-run previews, duplicate-safe moves, undo 
 
 [Project index and usage](https://github.com/Kapilesh-T/Linux-Projects#project-index) · [Tests](https://github.com/Kapilesh-T/Linux-Projects/actions) · [Latest release](https://github.com/Kapilesh-T/Linux-Projects/releases/latest) · [Source ZIP](https://github.com/Kapilesh-T/Linux-Projects/archive/refs/heads/main.zip)
 
+## Certificates and credentials
+
+| Credential | Issuing organization | Evidence |
+| --- | --- | --- |
+| AI for All: From Basics to GenAI Practice | NVIDIA | Certificate of Completion, December 9, 2026; [LinkedIn certifications](https://www.linkedin.com/in/kapilesh-t/details/certifications/) |
+| Foundations of Cybersecurity | Google (Coursera) | [Credential verification](https://www.coursera.org/verify/FJLXEW1Q1BS0) |
+| Scale and Serve JAX Models on NVIDIA GPUs | Google Developer Program | [Learning badge](https://me.developers.google.com/badges/playlists/scale-and-serve-jax-models-on-nvidia-gpus?u=kapilesht) |
+
+These are learning credentials; they do not imply a professional licence or measured GPU benchmark.
+
 ## Hands-on learning notes
 
 - [Testing Bash file organizer dry-run mode in Termux](https://dev.to/kapilesh/testing-bash-file-organizer-dry-run-mode-in-termux-462n) — two sample files were classified correctly, with zero reported errors; both remained in the original temporary directory.
