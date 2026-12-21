@@ -25,6 +25,8 @@ My connection to NVIDIA is through learning and developer-community participatio
 
 [Project website](https://kapilesh-t.github.io/jax-model-inference-benchmark/) · [Project wiki](https://github.com/Kapilesh-T/jax-model-inference-benchmark/wiki)
 
+[Released software v0.3.0 (December 20, 2026)](https://github.com/Kapilesh-T/jax-model-inference-benchmark/releases/tag/v0.3.0) · [Featured software work on my ORCID record](https://orcid.org/0009-0007-7786-8739) (self-asserted educational software, not a peer-reviewed publication).
+
 An educational CPU benchmark and a small, offline experiment testing how changes to an image affect a handwritten-digit classifier.
 
 - **Benchmark:** compare NumPy, eager JAX and compiled JAX against a reference calculation; record CPU latency and throughput.
