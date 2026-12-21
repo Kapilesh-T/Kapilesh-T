@@ -4,7 +4,7 @@ I'm a first-year CSE student at SNS College of Technology, Coimbatore, intereste
 
 I'm also preparing for the IIT Madras BS in Data Science and Applications qualifier (not yet admitted to the Foundation level).
 
-[LinkedIn](https://www.linkedin.com/in/kapilesh-t/) · [Google Developer profile](https://g.dev/kapilesht) · [NVIDIA Developer Forums](https://forums.developer.nvidia.com/u/kapilesh) · [DEV Community](https://dev.to/kapilesh) · [GitLab](https://gitlab.com/tkapilesh2008) · [ORCID](https://orcid.org/0009-0007-7786-8739)
+[Professional portfolio website](https://kapilesh-t.github.io/Kapilesh-T/) · [LinkedIn](https://www.linkedin.com/in/kapilesh-t/) · [Google Developer profile](https://g.dev/kapilesht) · [NVIDIA Developer Forums](https://forums.developer.nvidia.com/u/kapilesh) · [DEV Community](https://dev.to/kapilesh) · [GitLab](https://gitlab.com/tkapilesh2008) · [ORCID](https://orcid.org/0009-0007-7786-8739)
 
 ## Projects
 
