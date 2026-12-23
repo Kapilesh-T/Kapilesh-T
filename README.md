@@ -82,7 +82,7 @@ These are learning credentials; they do not imply a professional licence or meas
 - [Testing Bash file organizer dry-run mode in Termux](https://dev.to/kapilesh/testing-bash-file-organizer-dry-run-mode-in-termux-462n) — two sample files were classified correctly, with zero reported errors; both remained in the original temporary directory.
 - [JAX JIT on a CPU: first-call vs second-call timing experiment](https://dev.to/kapilesh/jax-jit-on-a-cpu-my-first-call-vs-second-call-timing-experiment-4mmf) — a small Google Colab exercise (13.26 ms first timed call, 1.33 ms second). This is not a full repository benchmark or a universal speedup claim.
 
-The articles were AI-drafted from my own documented practical tests and contain explicit AI disclosure. Wider independent review and experiment reproduction remain ongoing.
+The articles were drafted from my own documented practical tests and contain explicit AI disclosure. Wider independent review and experiment reproduction remain ongoing.
 
 ## Current learning goals
 
@@ -90,6 +90,6 @@ The articles were AI-drafted from my own documented practical tests and contain 
 - Walk through, test and debug the existing code independently.
 - Reproduce the classifier robustness experiment and understand its limitations.
 
-Development and remediation have been AI-assisted. These are learning projects, not independent research, production security tools or measured GPU benchmarks. Personal code review and experiment reproduction are still learning milestones.
+Development and remediation have been released These are learning projects, not independent research, production security tools or measured GPU benchmarks. Personal code review and experiment reproduction are still learning milestones.
 
 I'm open to student research opportunities, AI security, cybersecurity and AI/ML internships, and beginner-friendly open-source contributions.
