@@ -6,6 +6,14 @@ I'm also preparing for the IIT Madras BS in Data Science and Applications qualif
 
 [Professional portfolio website](https://kapilesh-t.github.io/Kapilesh-T/) · [LinkedIn](https://www.linkedin.com/in/kapilesh-t/) · [Google Developer profile](https://g.dev/kapilesht) · [NVIDIA Developer Forums](https://forums.developer.nvidia.com/u/kapilesh) · [DEV Community](https://dev.to/kapilesh) · [GitLab](https://gitlab.com/tkapilesh2008) · [ORCID](https://orcid.org/0009-0007-7786-8739)
 
+[Featured projects](#projects) · [Learning credentials](#certificates-and-credentials) · [Hands-on notes](#hands-on-learning-notes) · [Current goals](#current-learning-goals)
+
+<p>
+  <a href="https://github.com/Kapilesh-T/Linux-Projects"><img src="https://img.shields.io/github/stars/Kapilesh-T/Linux-Projects?style=flat&label=Linux%20Projects" alt="Linux Projects stars"></a>
+  <a href="https://github.com/Kapilesh-T/jax-model-inference-benchmark"><img src="https://img.shields.io/github/stars/Kapilesh-T/jax-model-inference-benchmark?style=flat&label=JAX%20Benchmark" alt="JAX benchmark stars"></a>
+  <a href="https://github.com/Kapilesh-T"><img src="https://img.shields.io/badge/GitHub-Kapilesh--T-181717?logo=github" alt="GitHub profile"></a>
+</p>
+
 ## NVIDIA Developer community and AI learning
 
 I participate in the NVIDIA Developer Forums as a student learning AI deployment and GPU inference. On December 9, 2026, I completed NVIDIA's **AI for All: From Basics to GenAI Practice** course. My Google Developer Program learning badge for **Scale and Serve JAX Models on NVIDIA GPUs** is a separate credential. I also earned the **Google Cloud & NVIDIA community member** badge on November 10, 2026, which recognizes community membership, not a course or professional certification.
@@ -17,7 +25,7 @@ I participate in the NVIDIA Developer Forums as a student learning AI deployment
 
 My connection to NVIDIA is through learning and developer-community participation, not employment or professional certification. Actual NVIDIA GPU benchmark measurements remain pending.
 
-## Projects
+## Projects\n\nThe repositories below are the main public engineering workspaces. Each project README links to its own setup, architecture, testing and security documentation.
 
 ### [JAX Model Inference Benchmark](https://github.com/Kapilesh-T/jax-model-inference-benchmark)
 
