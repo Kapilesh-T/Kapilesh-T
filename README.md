@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Kapilesh-T/Kapilesh-T/visual-branding-refresh/assets/brand/profile-mark.svg" width="112" alt="Kapilesh T profile mark">
+<img src="https://raw.githubusercontent.com/Kapilesh-T/Kapilesh-T/main/assets/brand/profile-mark.svg" width="112" alt="Kapilesh T profile mark">
 
 </div>
 
-![Kapilesh T — AI Security and Machine Learning](https://raw.githubusercontent.com/Kapilesh-T/Kapilesh-T/visual-branding-refresh/assets/brand/readme-banner.svg)
+![Kapilesh T — AI Security and Machine Learning](https://raw.githubusercontent.com/Kapilesh-T/Kapilesh-T/main/assets/brand/readme-banner.svg)
 
 <div align="center">
 
