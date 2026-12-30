@@ -9,7 +9,7 @@
 
 **Computer Science student | AI security learner | Open-source builder**
 
-[Projects](#-featured-engineering-projects) · [NVIDIA learning](#-nvidia--ai-learning) · [Credentials](#-learning-credentials) · [Notes](#-technical-notes) · [Roadmap](#-current-focus)
+[Projects](#-featured-engineering-projects) · [JAX project site](https://kapilesh-t.github.io/jax-model-inference-benchmark/) · [NVIDIA learning](#-nvidia--ai-learning) · [Credentials](#-learning-credentials) · [Notes](#-technical-notes) · [Roadmap](#-current-focus)
 
 </div>
 
