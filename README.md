@@ -45,6 +45,10 @@ My current focus is building strong foundations in Python, Linux, mathematics, s
 
 **Academic note:** I am preparing for the IIT Madras BS in Data Science and Applications qualifier. I have not yet been admitted to the Foundation level.
 
+## 🗺️ Portfolio architecture
+
+![Engineering portfolio map: Linux systems, JAX machine learning experiments and AI security direction](assets/portfolio-map.svg)
+
 ## 🧪 Featured engineering projects
 
 <table>
@@ -130,6 +134,12 @@ The articles were AI-drafted from my documented practical tests and include AI d
 | AI / ML | Mathematics, statistics, JAX, model evaluation and PyTorch |
 | AI security | Adversarial ML, LLM security, threat modelling and defensive testing |
 | Research practice | Reproduction, experiment design, technical writing and evidence quality |
+
+## 🧭 Learning roadmap
+
+![AI security learning roadmap from core computing foundations through machine learning engineering to AI security research](assets/learning-roadmap.svg)
+
+This roadmap describes the intended learning sequence. It is not a claim that all stages are complete.
 
 ## About project development
 
