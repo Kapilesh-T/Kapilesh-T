@@ -1,4 +1,10 @@
-![Kapilesh T — AI Security and Machine Learning](https://raw.githubusercontent.com/Kapilesh-T/Kapilesh-T/main/assets/profile-hero.svg)
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Kapilesh-T/Kapilesh-T/visual-branding-refresh/assets/brand/profile-mark.svg" width="112" alt="Kapilesh T profile mark">
+
+</div>
+
+![Kapilesh T — AI Security and Machine Learning](https://raw.githubusercontent.com/Kapilesh-T/Kapilesh-T/visual-branding-refresh/assets/brand/readme-banner.svg)
 
 <div align="center">
 
