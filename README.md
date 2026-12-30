@@ -51,7 +51,7 @@ The classifier uses 8×8 grayscale images from the digits dataset. The experimen
 
 These are documented five-seed CPU results on this small educational model; epsilon is the maximum pixel change on a normalized 0–1 scale. They are not a general security assessment.
 
-[Accuracy graph and raw results](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/docs/ROBUSTNESS.md) · [CPU benchmark results](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/docs/CPU_RESULTS.md) · [Threat model](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/docs/THREAT_MODEL.md)
+[Architecture](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/docs/ARCHITECTURE.md) · [Accuracy graph and raw results](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/docs/ROBUSTNESS.md) · [CPU benchmark results](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/docs/CPU_RESULTS.md) · [Threat model](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/docs/THREAT_MODEL.md)
 
 [Tests](https://github.com/Kapilesh-T/jax-model-inference-benchmark/actions) · [Latest release](https://github.com/Kapilesh-T/jax-model-inference-benchmark/releases/latest) · [Source ZIP](https://github.com/Kapilesh-T/jax-model-inference-benchmark/archive/refs/heads/main.zip)
 
@@ -73,7 +73,7 @@ Five educational projects for everyday Linux tasks.
 
 The scripts use safeguards such as dry-run previews, duplicate-safe moves, undo journals and account validation. Four tools include regression tests; the account-management project also defines isolated lifecycle checks.
 
-[Project index and usage](https://github.com/Kapilesh-T/Linux-Projects#project-index) · [Tests](https://github.com/Kapilesh-T/Linux-Projects/actions) · [Latest release](https://github.com/Kapilesh-T/Linux-Projects/releases/latest) · [Source ZIP](https://github.com/Kapilesh-T/Linux-Projects/archive/refs/heads/main.zip)
+[Project index and usage](https://github.com/Kapilesh-T/Linux-Projects#project-index) · [Architecture](https://github.com/Kapilesh-T/Linux-Projects/blob/main/docs/architecture.md) · [Tests](https://github.com/Kapilesh-T/Linux-Projects/actions) · [Latest release](https://github.com/Kapilesh-T/Linux-Projects/releases/latest) · [Source ZIP](https://github.com/Kapilesh-T/Linux-Projects/archive/refs/heads/main.zip)
 
 ## Certificates and credentials
 
