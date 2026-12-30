@@ -1,12 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="430" viewBox="0 0 1120 430" role="img" aria-labelledby="title desc">
-<title id="title">GitHub profile statistics dashboard</title>
-<desc id="desc">The automated GitHub Actions workflow will populate verified public account and repository statistics on its first run.</desc>
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101a31"/><stop offset="1" stop-color="#172b46"/></linearGradient></defs>
+<title id="title">GitHub account and repository statistics</title>
+<desc id="desc">Public account metrics and primary languages across non-fork public repositories, refreshed by GitHub Actions.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101a31"/><stop offset="1" stop-color="#172b46"/></linearGradient><linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#42d6c5"/><stop offset="1" stop-color="#5b8cff"/></linearGradient></defs>
 <rect width="1120" height="430" rx="24" fill="url(#bg)"/>
 <rect x="1" y="1" width="1118" height="428" rx="23" fill="none" stroke="#344866"/>
-<text x="38" y="52" fill="#8da8cc" font-size="15" font-weight="700" font-family="Arial,sans-serif">GITHUB PROFILE ANALYTICS</text>
-<text x="38" y="91" fill="#f3f7ff" font-size="27" font-weight="700" font-family="Arial,sans-serif">Live statistics dashboard</text>
-<text x="38" y="160" fill="#dce8f8" font-size="18" font-family="Arial,sans-serif">Waiting for the first GitHub Actions refresh.</text>
-<text x="38" y="200" fill="#9db4d4" font-size="14" font-family="Arial,sans-serif">The workflow will fetch public account and repository data and generate this visual.</text>
-<text x="38" y="405" fill="#829bbd" font-size="11" font-family="Arial,sans-serif">No estimated or fabricated metrics · Source: GitHub REST API</text>
+<text x="38" y="48" fill="#8da8cc" font-size="15" font-weight="700" font-family="Inter,Segoe UI,Arial,sans-serif">GITHUB PROFILE ANALYTICS</text>
+<text x="38" y="82" fill="#f3f7ff" font-size="25" font-weight="700" font-family="Inter,Segoe UI,Arial,sans-serif">Public account &amp; repository snapshot</text>
+<rect x="38" y="112" width="236" height="100" rx="15" fill="#1d3554" stroke="#365274"/>
+<text x="56" y="145" fill="#9db4d4" font-size="11" font-weight="700" font-family="Inter,Segoe UI,Arial,sans-serif">PUBLIC REPOSITORIES</text>
+<text x="56" y="187" fill="#ffffff" font-size="31" font-weight="700" font-family="Inter,Segoe UI,Arial,sans-serif">3</text>
+<rect x="310" y="112" width="236" height="100" rx="15" fill="#1d3554" stroke="#365274"/>
+<text x="328" y="145" fill="#9db4d4" font-size="11" font-weight="700" font-family="Inter,Segoe UI,Arial,sans-serif">TOTAL STARS</text>
+<text x="328" y="187" fill="#ffffff" font-size="31" font-weight="700" font-family="Inter,Segoe UI,Arial,sans-serif">8</text>
+<rect x="582" y="112" width="236" height="100" rx="15" fill="#1d3554" stroke="#365274"/>
+<text x="600" y="145" fill="#9db4d4" font-size="11" font-weight="700" font-family="Inter,Segoe UI,Arial,sans-serif">TOTAL FORKS</text>
+<text x="600" y="187" fill="#ffffff" font-size="31" font-weight="700" font-family="Inter,Segoe UI,Arial,sans-serif">0</text>
+<rect x="854" y="112" width="236" height="100" rx="15" fill="#1d3554" stroke="#365274"/>
+<text x="872" y="145" fill="#9db4d4" font-size="11" font-weight="700" font-family="Inter,Segoe UI,Arial,sans-serif">FOLLOWERS</text>
+<text x="872" y="187" fill="#ffffff" font-size="31" font-weight="700" font-family="Inter,Segoe UI,Arial,sans-serif">4</text>
+<text x="38" y="258" fill="#a9c1e2" font-size="14" font-weight="700" font-family="Inter,Segoe UI,Arial,sans-serif">PRIMARY LANGUAGES</text>
+<text x="1080" y="258" fill="#829bbd" font-size="11" font-weight="400" font-family="Inter,Segoe UI,Arial,sans-serif">Repository count · not code-size share</text>
+<text x="38" y="298" fill="#e8eefc" font-size="13" font-weight="600" font-family="Inter,Segoe UI,Arial,sans-serif">Python</text>
+<rect x="210" y="285" width="690" height="11" rx="5.5" fill="#263d5b"/>
+<rect x="210" y="285" width="690" height="11" rx="5.5" fill="url(#bar)"/>
+<text x="922" y="298" fill="#dce8f8" font-size="12" font-weight="600" font-family="Inter,Segoe UI,Arial,sans-serif">2</text>
+<text x="38" y="323" fill="#e8eefc" font-size="13" font-weight="600" font-family="Inter,Segoe UI,Arial,sans-serif">Shell</text>
+<rect x="210" y="310" width="690" height="11" rx="5.5" fill="#263d5b"/>
+<rect x="210" y="310" width="345" height="11" rx="5.5" fill="url(#bar)"/>
+<text x="922" y="323" fill="#dce8f8" font-size="12" font-weight="600" font-family="Inter,Segoe UI,Arial,sans-serif">1</text>
+<text x="38" y="405" fill="#829bbd" font-size="11" font-weight="400" font-family="Inter,Segoe UI,Arial,sans-serif">Source: GitHub REST API · Non-fork public repositories · Updated 2026-12-30 09:16 UTC</text>
+<text x="1080" y="405" fill="#42d6c5" font-size="10" font-weight="700" font-family="Inter,Segoe UI,Arial,sans-serif">AUTO-REFRESHED</text>
 </svg>
