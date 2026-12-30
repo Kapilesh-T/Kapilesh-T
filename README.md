@@ -2,6 +2,19 @@
 
 <div align="center">
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kapilesh-t/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kapilesh-t.github.io/Kapilesh-T/)
+[![GitHub](https://img.shields.io/badge/GitHub-Explore-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kapilesh-T)
+[![NVIDIA Developer Forums](https://img.shields.io/badge/NVIDIA-Developer_Forums-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](https://forums.developer.nvidia.com/u/kapilesh)
+
+[![DEV Community](https://img.shields.io/badge/DEV-Technical_Articles-0A0A0A?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/kapilesh)
+[![JAX Project](https://img.shields.io/badge/JAX_Project-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Kapilesh-T/jax-model-inference-benchmark)
+[![Linux Projects](https://img.shields.io/badge/Linux_Projects-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Kapilesh-T/Linux-Projects)
+
+</div>
+
+<div align="center">
+
 **B.E. CSE Student · AI / ML Security Learner · Python & Linux Projects**
 
 Coimbatore, India
