@@ -146,3 +146,31 @@ The links above point to public profiles or community accounts that are already 
 
 ---
 
+## Visual learning and project dashboards
+
+<div align="center">
+
+![AI security learning roadmap](assets/learning-roadmap.svg)
+
+![Research learning path](assets/research-path.svg)
+
+![Linux engineering lab overview](assets/linux-lab.svg)
+
+</div>
+
+### Tools used in current learning projects
+
+<div align="center">
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash/)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://www.kernel.org/)
+[![JAX](https://img.shields.io/badge/JAX-5E4AE3?style=for-the-badge&logo=google&logoColor=white)](https://github.com/jax-ml/jax)
+[![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org/)
+[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
+[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/features/actions)
+[![Pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)](https://pytest.org/)
+
+</div>
+
+*The diagrams describe my learning direction and project scope. Tool badges indicate technologies used in learning projects, not professional-level proficiency. Images are repository-hosted SVG assets; external badge images depend on Shields.io availability.*
