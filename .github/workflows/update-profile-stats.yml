@@ -36,7 +36,7 @@ jobs:
 
       - name: Commit refreshed dashboard
         run: |
-          if git diff --quiet -- assets/github-stats.svg; then
+          if [ -z "$(git status --porcelain -- assets/github-stats.svg)" ]; then
             echo "Statistics are unchanged."
             exit 0
           fi
