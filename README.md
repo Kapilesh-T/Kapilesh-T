@@ -120,17 +120,19 @@ Interested in beginner-friendly open-source contributions, student research oppo
 
 The links above point to public profiles or community accounts that are already associated with my developer identity. I use these platforms for learning, technical writing, project sharing and research identity—not to imply employment, endorsements or platform affiliation.
 
-## GitHub activity
+## GitHub statistics and activity
 
 <div align="center">
 
-![Profile project dashboard](https://raw.githubusercontent.com/Kapilesh-T/Kapilesh-T/main/assets/profile-dashboard.svg)
+![Live GitHub statistics dashboard](https://raw.githubusercontent.com/Kapilesh-T/Kapilesh-T/main/assets/github-stats.svg)
 
-GitHub's own contribution calendar and activity indicators appear on the profile page outside this README. The dashboard above is a repository-hosted visual summary of the projects and learning direction; it intentionally avoids fabricated or stale activity counts.
+![Profile project and learning dashboard](https://raw.githubusercontent.com/Kapilesh-T/Kapilesh-T/main/assets/profile-dashboard.svg)
 
 </div>
 
-*The project dashboard is a static visual summary. GitHub-native contribution data remains available on the profile page; it is not duplicated here with third-party counters.*
+The statistics dashboard is generated from GitHub's public REST API by this repository's GitHub Actions workflow. It reports public non-fork repository count, total stars, total forks, followers and primary-language repository counts. It refreshes daily and can also be run manually from the **Actions** tab.
+
+The language chart counts repositories by their primary language; it is not a code-size percentage. GitHub's contribution calendar remains available in the profile's native activity section.
 
 ## Project and learning links
 
