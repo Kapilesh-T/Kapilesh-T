@@ -126,7 +126,7 @@ The articles were AI-assisted from documented learning exercises. Their scope an
 ## 🗺️ Portfolio map
 
 <p align="center">
-  <a href="https://github.com/Kapilesh-T/Linux-Projects"><img src="assets/portfolio-map.svg" alt="Portfolio map linking Linux systems, JAX machine learning experiments and the AI security learning direction" width="100%"></a>
+  <a href="https://kapilesh-t.github.io/Kapilesh-T/"><img src="assets/portfolio-map.svg" alt="Portfolio map linking Linux systems, JAX machine learning experiments and the AI security learning direction" width="100%"></a>
 </p>
 
 ## 🎯 Current focus
@@ -144,7 +144,7 @@ I am interested in student research opportunities, AI/ML and cybersecurity inter
 
 <p align="center">
   <a href="https://www.linkedin.com/in/kapilesh-t/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
-  <a href="mailto:kapilesh.t@example.com"><img src="https://img.shields.io/badge/Email-Contact-555555?style=for-the-badge&logo=gmail&logoColor=white" alt="Email contact"></a>
+  <a href="https://github.com/Kapilesh-T"><img src="https://img.shields.io/badge/Explore_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub"></a>
 </p>
 
 ---
