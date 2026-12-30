@@ -2,6 +2,13 @@
 
 I'm a first-year Computer Science and Engineering student at SNS College of Technology, Coimbatore, specializing in Internet of Things, Cyber Security and Blockchain Technology, and interested in AI security and how machine learning systems fail. I'm learning Python, Linux, statistics and machine learning to build the foundations for AI security research.
 
+**Explore:** [Projects](#projects) · [NVIDIA learning](#nvidia-developer-community-and-ai-learning) · [Credentials](#certificates-and-credentials) · [Hands-on notes](#hands-on-learning-notes) · [Current learning goals](#current-learning-goals) · [Portfolio website](https://kapilesh-t.github.io/Kapilesh-T/) · [LinkedIn](https://www.linkedin.com/in/kapilesh-t/) · [ORCID](https://orcid.org/0009-0007-7786-8739)
+
+**Project repositories:** [JAX Model Inference Benchmark](https://github.com/Kapilesh-T/jax-model-inference-benchmark) · [Linux Projects](https://github.com/Kapilesh-T/Linux-Projects)
+
+This profile README is the portfolio index. Each project repository is the source of truth for its architecture, setup instructions, test evidence, security scope, release history and contribution guidance. Learning credentials and AI-assisted work are labelled separately from professional certification and independent research.
+
+
 I'm also preparing for the IIT Madras BS in Data Science and Applications qualifier (not yet admitted to the Foundation level).
 
 [Professional portfolio website](https://kapilesh-t.github.io/Kapilesh-T/) · [LinkedIn](https://www.linkedin.com/in/kapilesh-t/) · [Google Developer profile](https://g.dev/kapilesht) · [NVIDIA Developer Forums](https://forums.developer.nvidia.com/u/kapilesh) · [DEV Community](https://dev.to/kapilesh) · [GitLab](https://gitlab.com/tkapilesh2008) · [ORCID](https://orcid.org/0009-0007-7786-8739)
