@@ -2,9 +2,11 @@
 
 <div align="center">
 
-[LinkedIn](https://www.linkedin.com/in/kapilesh-t/) · [Portfolio](https://kapilesh-t.github.io/Kapilesh-T/) · [GitHub](https://github.com/Kapilesh-T) · [NVIDIA Developer Forums](https://forums.developer.nvidia.com/u/kapilesh) · [Google Developer](https://g.dev/kapilesht)
+[Portfolio](https://kapilesh-t.github.io/Kapilesh-T/) · [GitHub](https://github.com/Kapilesh-T) · [LinkedIn](https://www.linkedin.com/in/kapilesh-t/) · [Google Developer](https://g.dev/kapilesht) · [NVIDIA Developer Forums](https://forums.developer.nvidia.com/u/kapilesh) · [DEV Community](https://dev.to/kapilesh) · [GitLab](https://gitlab.com/tkapilesh2008) · [ORCID](https://orcid.org/0009-0007-7786-8739)
 
 </div>
+
+**Project websites:** [JAX benchmark](https://kapilesh-t.github.io/jax-model-inference-benchmark/) · [Linux Projects](https://kapilesh-t.github.io/Linux-Projects/) · [JAX wiki](https://github.com/Kapilesh-T/jax-model-inference-benchmark/wiki) · [Linux wiki](https://github.com/Kapilesh-T/Linux-Projects/wiki)
 
 # About
 
@@ -49,7 +51,8 @@ These lists distinguish project exposure from topics still being studied; they a
 
 ## Learning credentials
 
-- **NVIDIA — AI for All: From Basics to GenAI Practice:** Certificate of Completion, December 9, 2026.
+- **NVIDIA — AI for All: From Basics to GenAI Practice:** Certificate of Completion, December 9, 2026. [Credential listing](https://www.linkedin.com/in/kapilesh-t/details/certifications/).
+- **NVIDIA Developer community:** [Google Developer Program community badge](https://me.developers.google.com/badges/nvidia-developer?u=kapilesht) (community membership, not a course certification).
 - **Google — Foundations of Cybersecurity:** [Coursera credential record](https://www.coursera.org/verify/FJLXEW1Q1BS0).
 - **Google Developer Program — Scale and Serve JAX Models on NVIDIA GPUs:** [Learning badge](https://me.developers.google.com/badges/playlists/scale-and-serve-jax-models-on-nvidia-gpus?u=kapilesht).
 
