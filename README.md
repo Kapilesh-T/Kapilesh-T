@@ -10,9 +10,9 @@
 
 # About
 
-I am a first-year B.E. Computer Science and Engineering student at **SNS College of Technology, Coimbatore**, specializing in Internet of Things and Cyber Security including Blockchain Technology.
+I'm a first-year B.E. Computer Science and Engineering student at **SNS College of Technology, Coimbatore**, specializing in Internet of Things and Cyber Security including Blockchain Technology.
 
-My long-term direction is **AI security research**. I am developing the foundations through Python, Linux, mathematics, machine learning and security-focused experimentation. I learn by building, testing, documenting results and stating limitations.
+I'm working toward **AI security research**. Right now, that means strengthening my foundations in Python, Linux, mathematics, machine learning and cybersecurity, then applying what I learn through small experiments. I try to document the setup, results and limitations so someone else can understand what I tested.
 
 > **Academic status:** Preparing for the IIT Madras BS in Data Science and Applications qualifier; not yet admitted.
 
@@ -22,10 +22,10 @@ My long-term direction is **AI security research**. I am developing the foundati
 
 **Python · JAX · NumPy · Adversarial ML · pytest**
 
-An educational CPU inference benchmark and a separate offline experiment exploring adversarial robustness in a small handwritten-digit classifier.
+An educational CPU inference benchmark, alongside a separate offline experiment on adversarial robustness in a small handwritten-digit classifier.
 
 - Compares NumPy, eager JAX and compiled JAX on a synthetic workload.
-- Includes FGSM and PGD experiments, tests and reproducibility documentation.
+- Includes FGSM and PGD experiments, tests and reproduction notes.
 - Reports CPU measurements only; NVIDIA GPU measurements are not claimed.
 
 Read: [Architecture](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/docs/ARCHITECTURE.md) · [Robustness results](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/docs/ROBUSTNESS.md)
@@ -37,7 +37,7 @@ Read: [Architecture](https://github.com/Kapilesh-T/jax-model-inference-benchmark
 Five practical learning projects covering password generation, Linux command references, system reporting, file organization and lab-scoped user/group administration.
 
 - Includes regression tests and GitHub Actions checks.
-- Uses dry-run and disposable-lab guidance for potentially disruptive operations.
+- Uses dry-run guidance and disposable-lab instructions for operations that could change a system.
 
 Read: [Project architecture](https://github.com/Kapilesh-T/Linux-Projects/blob/main/docs/architecture.md) · [Safety and testing](https://github.com/Kapilesh-T/Linux-Projects#safety-and-testing)
 
@@ -47,7 +47,7 @@ Read: [Project architecture](https://github.com/Kapilesh-T/Linux-Projects/blob/m
 
 **Currently studying:** data structures and algorithms, mathematics and statistics, machine learning, PyTorch, operating systems, networking, adversarial ML and LLM security.
 
-These lists distinguish project exposure from topics still being studied; they are not claims of professional proficiency.
+These lists separate tools I've used in projects from subjects I'm still learning. They aren't claims of professional proficiency.
 
 ## Learning credentials
 
@@ -56,25 +56,25 @@ These lists distinguish project exposure from topics still being studied; they a
 - **Google — Foundations of Cybersecurity:** [Coursera credential record](https://www.coursera.org/verify/FJLXEW1Q1BS0).
 - **Google Developer Program — Scale and Serve JAX Models on NVIDIA GPUs:** [Learning badge](https://me.developers.google.com/badges/playlists/scale-and-serve-jax-models-on-nvidia-gpus?u=kapilesht).
 
-These are learning credentials, not professional licences, employment or endorsements. I participate in developer communities and do not represent Google or NVIDIA.
+These are learning credentials, not professional licences, employment or endorsements. I take part in developer communities but don't represent Google or NVIDIA.
 
 ## Technical writing
 
 - [Testing Bash file-organizer dry-run mode in Termux](https://dev.to/kapilesh/testing-bash-file-organizer-dry-run-mode-in-termux-462n)
 - [JAX JIT on a CPU: first-call vs second-call timing](https://dev.to/kapilesh/jax-jit-on-a-cpu-my-first-call-vs-second-call-timing-experiment-4mmf)
 
-The articles were AI-assisted from documented learning exercises. Their scope and limitations are stated in the articles.
+The articles were AI-assisted and are based on documented learning exercises. Their scope and limitations are stated in the articles.
 
 ## Current priorities
 
 1. Strengthen Python, Linux, networking and mathematical foundations.
 2. Improve machine-learning evaluation and adversarial robustness experiments.
 3. Learn LLM application security and defensive testing.
-4. Build reproducible projects with clear tests, documentation and honest evidence.
+4. Keep building projects that others can run, inspect and reproduce.
 
 ## Collaboration
 
-Interested in beginner-friendly open-source contributions, student research opportunities, and AI/ML or cybersecurity internships where I can learn, contribute and receive technical feedback.
+I'm interested in beginner-friendly open-source contributions, student research opportunities, and AI/ML or cybersecurity internships where I can learn from experienced people, contribute carefully and get technical feedback.
 
 ---
 
