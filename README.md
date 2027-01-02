@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[Portfolio](https://kapilesh-t.github.io/Kapilesh-T/) · [GitHub](https://github.com/Kapilesh-T) · [LinkedIn](https://www.linkedin.com/in/kapilesh-t/) · [Google Developer](https://g.dev/kapilesht) · [NVIDIA Developer Forums](https://forums.developer.nvidia.com/u/kapilesh) · [DEV Community](https://dev.to/kapilesh) · [GitLab](https://gitlab.com/tkapilesh2008) · [ORCID](https://orcid.org/0009-0007-7786-8739)
+[Portfolio](https://kapilesh-t.github.io/Kapilesh-T/) · [GitHub](https://github.com/Kapilesh-T) · [LinkedIn](https://www.linkedin.com/in/kapilesh-t/) · [Microsoft Learn credential](https://learn.microsoft.com/en-us/users/kapilesh-7833/credentials/applied-skill/get-started-developing-agents-in-microsoft-foundry) · [Google Developer](https://g.dev/kapilesht) · [NVIDIA Developer Forums](https://forums.developer.nvidia.com/u/kapilesh) · [DEV Community](https://dev.to/kapilesh) · [GitLab](https://gitlab.com/tkapilesh2008) · [ORCID](https://orcid.org/0009-0007-7786-8739)
 
 </div>
 
@@ -51,6 +51,7 @@ These lists separate tools I've used in projects from subjects I'm still learnin
 
 ## Learning credentials
 
+- **Microsoft — Get started developing agents in Microsoft Foundry:** Microsoft Applied Skills credential, earned January 2, 2027. [Verify credential](https://learn.microsoft.com/en-us/users/kapilesh-7833/credentials/applied-skill/get-started-developing-agents-in-microsoft-foundry). This is an Applied Skills credential, not a role-based Microsoft certification exam.
 - **NVIDIA — AI for All: From Basics to GenAI Practice:** Certificate of Completion, December 9, 2026. [Credential listing](https://www.linkedin.com/in/kapilesh-t/details/certifications/).
 - **NVIDIA Developer community:** [Google Developer Program community badge](https://me.developers.google.com/badges/nvidia-developer?u=kapilesht) (community membership, not a course certification).
 - **Google — Foundations of Cybersecurity:** [Coursera credential record](https://www.coursera.org/verify/FJLXEW1Q1BS0).
